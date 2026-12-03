@@ -1,0 +1,901 @@
+{"t":"2026-12-02T18:35:52.008Z","type":"open","series":"1h","group":"2qJbbq8RziwA5Hbeagv7tVQ9nbHYUCPFLHmCN5FyZfvo","endTs":1796238000,"spot":71.81948618,"vol":0.526656392656369,"edges":[71.65,71.82,71.99],"legs":["ECYLp2vWv9phAECnKdzfbNsbpNoRbKPsjKMp4qderat3","EUqcdzkhsq92bt5CFjcRaE9umd1AdmnmpBBVGkwTNYMV","y1KENd3evozhg7B3r3MAWh14z36X8aJhQnpoXbx5dLz","3ozULQ47BwmPSm6bbepNfVe2boSFXRgfE4V8JLS8BdHX"]}
+{"t":"2026-12-02T19:00:20.494Z","type":"settle","series":"1h","group":"2qJbbq8RziwA5Hbeagv7tVQ9nbHYUCPFLHmCN5FyZfvo","endTs":1796238000,"price":71.95467598,"publishTime":1796238002,"bin":2,"label":"71.82-71.99","memoSig":"51YebTa3C4cUPNa59dWbSxzTSnYSD5Mki6R2N2vCE77KpdtFTQFPUPUcuqAiT2NXUtQh6kfY8sz698ndcM3Jrmnt"}
+{"t":"2026-12-02T20:00:25.788Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"4Qgju45Fqbnari4EcG9QTAn2JbsoC459V9UBbv2UNL5Cr3sU9HQWwpCHcRM1nNN5BxswQ7Se57k9bNL9sFoNUpCm\",\"amoun"}
+{"t":"2026-12-02T20:00:34.919Z","type":"open","series":"1h","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","endTs":1796245200,"spot":72.69024267,"vol":0.5256552101799941,"edges":[72.22,72.42,72.56,72.69,72.82,72.97,73.16],"legs":["7AsLKQV7dfihz8kUdcKKv2BJSBHWRLeFh1HVvPaRChGH","8RBGEynDER4WHDp6aqPMGqoNJyupUoXxqLUCWJ4UFqHe","ESuniSnH7zHh5LqLpbPdNvKpfi2qRnDwbFw3NWTb2Bsm","Bz7Vk8ZJqqk7L3KuCmvX3HHf3mfyPCBVMLm4YnneN17q","9bs5j65iokNaRjBo3tizWUzZi7JfzUUXZLhGYLAdw9yh","2dZ9Pu7HXUxrD4y8XLWShc1rf3hntKhHTSmNfFGAqmCr","6KepDFNmGErwdHmVgE9dZArjr8z1Mp6r599GZujCsrW8","CVYR35yTYrcJhsw5HzA9LX6db54GKAJ2X7pyYkX3FSzc"]}
+{"t":"2026-12-02T20:01:40.068Z","type":"faucet","status":429,"body":"{\"error\":\"This wallet already used the faucet — try again in 59 min\"}"}
+{"t":"2026-12-02T20:03:41.464Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:04:09.042Z","type":"open","series":"1d","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","endTs":1796256000,"spot":72.59917415,"vol":0.5259778490253024,"edges":[71.57,71.92,72.18,72.39,72.6,72.8,73.03,73.28,73.64],"legs":["HdyevMRFvDXT8LXsKC5YyFdMYE7mg5vtdJmvFRVXZnr2","H2Pj1dmLVWKWGqFCHm12jmZghEDVzWEgzCt6ERzLhq1m","5GFVCmiEMfRoJB7ciYj1ku9GsoKTrT8vcXxnzG9w4GdC","FJSioxKYNxzNAAqT7otMFoAM5azwmBMmTMf9eCcQ3pU2","46N7WfEGevffYybZZ1r1S4petacwHX522rmNkAjsXGhE","4RbxEEFXkLE5sFw3Bfo8aShHAiqGQE33sL313LpmHeRZ","2WGEUYpDbJ7YVWfwvU9X4GjrHuKm11QPemjzbtn2DRAB","yQ8d6LK1uWDSS7L9Z3gVss5oQLpWRXZLtzsdA8WpHv9","E7QYoM7LwV1Hd4R9nDEjdnLXMuT2ujDdn4zVkgMbz6r5","MYs2j1zWFWZ5RE5cEyU4rsiqU13JKtHMkvoQ1aTNmNR"]}
+{"t":"2026-12-02T20:04:29.300Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:04:49.546Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:05:09.813Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:05:30.451Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:05:50.733Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:06:10.994Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:06:31.234Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:06:51.477Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:07:11.802Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:07:32.112Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:07:52.393Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:08:12.679Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:08:32.934Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:08:53.198Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:09:13.443Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:09:34.124Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:09:54.500Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:10:14.808Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:10:35.116Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:10:55.421Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:11:15.694Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:11:36.085Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:11:56.344Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:12:16.587Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:12:36.838Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:12:57.176Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:13:17.511Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:13:37.794Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:13:58.068Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:14:18.314Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:14:38.556Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:14:58.820Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:15:19.058Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:15:39.493Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:15:59.742Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:16:20.078Z","type":"error","where":"cancel","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x178b. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T20:17:11.911Z","type":"faucet","status":429,"body":"{\"error\":\"This wallet already used the faucet — try again in 44 min\"}"}
+{"t":"2026-12-02T20:18:59.177Z","type":"faucet","status":429,"body":"{\"error\":\"This wallet already used the faucet — try again in 42 min\"}"}
+{"t":"2026-12-02T20:19:21.296Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.125,"fair":0.168,"side":"yes","usd":1.73}
+{"t":"2026-12-02T20:19:43.565Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.217,"fair":0.168,"side":"no","usd":1.95}
+{"t":"2026-12-02T20:23:52.484Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.192,"fair":0.144,"side":"no","usd":1.9}
+{"t":"2026-12-02T20:23:57.012Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"<72.22","market":0.125,"fair":0.084,"side":"no","usd":1.63}
+{"t":"2026-12-02T20:24:14.454Z","type":"faucet","status":429,"body":"{\"error\":\"This wallet already used the faucet — try again in 37 min\"}"}
+{"t":"2026-12-02T20:24:57.201Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"<72.22","market":0.111,"fair":0.067,"side":"no","usd":4.27}
+{"t":"2026-12-02T20:25:20.043Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.169,"fair":0.11,"side":"no","usd":3.93}
+{"t":"2026-12-02T20:25:21.940Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.125,"fair":0.165,"side":"yes","usd":0.45}
+{"t":"2026-12-02T20:26:25.526Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.125,"fair":0.166,"side":"yes","usd":0.46}
+{"t":"2026-12-02T20:26:47.938Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.125,"fair":0.167,"side":"yes","usd":0.47}
+{"t":"2026-12-02T20:27:30.882Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.1,"fair":0.058,"side":"no","usd":5.13}
+{"t":"2026-12-02T20:27:35.053Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"<72.22","market":0.08,"fair":0.033,"side":"no","usd":6.35}
+{"t":"2026-12-02T20:27:45.035Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.128,"fair":0.087,"side":"no","usd":3.24}
+{"t":"2026-12-02T20:31:33.501Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.125,"fair":0.165,"side":"yes","usd":0.41}
+{"t":"2026-12-02T20:32:16.841Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.099,"fair":0.151,"side":"yes","usd":0.49}
+{"t":"2026-12-02T20:35:03.787Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.135,"fair":0.18,"side":"yes","usd":0.44}
+{"t":"2026-12-02T20:35:05.668Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.153,"fair":0.196,"side":"yes","usd":0.44}
+{"t":"2026-12-02T20:35:28.288Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.154,"fair":0.195,"side":"yes","usd":0.42}
+{"t":"2026-12-02T20:35:50.909Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.153,"fair":0.111,"side":"no","usd":2.48}
+{"t":"2026-12-02T20:38:37.207Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.166,"fair":0.113,"side":"no","usd":2.8}
+{"t":"2026-12-02T20:38:39.282Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.154,"fair":0.201,"side":"yes","usd":0.44}
+{"t":"2026-12-02T20:38:49.099Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.124,"fair":0.166,"side":"yes","usd":0.38}
+{"t":"2026-12-02T20:41:14.829Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.129,"fair":0.17,"side":"yes","usd":0.34}
+{"t":"2026-12-02T20:41:16.776Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.153,"fair":0.113,"side":"no","usd":2.07}
+{"t":"2026-12-02T20:41:39.654Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.183,"fair":0.226,"side":"yes","usd":0.41}
+{"t":"2026-12-02T20:42:43.000Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.183,"fair":0.231,"side":"yes","usd":0.44}
+{"t":"2026-12-02T20:45:28.877Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.125,"fair":0.085,"side":"no","usd":2.23}
+{"t":"2026-12-02T20:46:12.100Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.217,"fair":0.257,"side":"yes","usd":0.35}
+{"t":"2026-12-02T20:46:34.561Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.213,"fair":0.261,"side":"yes","usd":0.4}
+{"t":"2026-12-02T20:49:41.603Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.247,"fair":0.298,"side":"yes","usd":0.41}
+{"t":"2026-12-02T20:49:43.549Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.158,"fair":0.117,"side":"no","usd":1.51}
+{"t":"2026-12-02T20:50:05.865Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.187,"fair":0.242,"side":"yes","usd":0.39}
+{"t":"2026-12-02T20:50:07.827Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.129,"fair":0.087,"side":"no","usd":1.88}
+{"t":"2026-12-02T20:51:32.094Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.283,"fair":0.327,"side":"yes","usd":0.34}
+{"t":"2026-12-02T20:51:54.418Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.245,"fair":0.15,"side":"no","usd":2.26}
+{"t":"2026-12-02T20:51:56.259Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.226,"fair":0.311,"side":"yes","usd":0.59}
+{"t":"2026-12-02T20:52:06.469Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.097,"fair":0.17,"side":"yes","usd":0.38}
+{"t":"2026-12-02T20:52:29.017Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.22-72.42","market":0.099,"fair":0.044,"side":"no","usd":2.92}
+{"t":"2026-12-02T20:52:51.527Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.149,"fair":0.098,"side":"no","usd":1.72}
+{"t":"2026-12-02T20:53:34.873Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.314,"fair":0.358,"side":"yes","usd":0.31}
+{"t":"2026-12-02T20:53:57.298Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.179,"fair":0.224,"side":"yes","usd":0.24}
+{"t":"2026-12-02T20:54:19.931Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.113,"fair":0.05,"side":"no","usd":2.61}
+{"t":"2026-12-02T20:54:21.778Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.285,"fair":0.224,"side":"no","usd":1.01}
+{"t":"2026-12-02T20:54:31.474Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.21,"fair":0.27,"side":"yes","usd":0.33}
+{"t":"2026-12-02T20:54:54.027Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.253,"fair":0.315,"side":"yes","usd":0.35}
+{"t":"2026-12-02T20:54:56.281Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.242,"fair":0.182,"side":"no","usd":1.1}
+{"t":"2026-12-02T20:55:06.182Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.344,"fair":0.402,"side":"yes","usd":0.38}
+{"t":"2026-12-02T20:55:28.782Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.42-72.56","market":0.296,"fair":0.407,"side":"yes","usd":0.66}
+{"t":"2026-12-02T20:55:30.892Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.69-72.82","market":0.2,"fair":0.103,"side":"no","usd":2.15}
+{"t":"2026-12-02T20:55:40.518Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.82-72.97","market":0.069,"fair":0.01,"side":"no","usd":3.83}
+{"t":"2026-12-02T20:56:23.423Z","type":"mm","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","leg":"72.56-72.69","market":0.385,"fair":0.436,"side":"yes","usd":0.31}
+{"t":"2026-12-02T20:59:26.327Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T20:59:48.117Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.07,"fair":0.113,"side":"yes","usd":0.44}
+{"t":"2026-12-02T21:00:11.129Z","type":"settle","series":"1h","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","endTs":1796245200,"price":72.4489623,"publishTime":1796245204,"bin":2,"label":"72.42-72.56","memoSig":"ecUaaNETvgLqjFiF5hVL2Sf5TTMxoJqFjkeCsJ6Vm5VxDUJ7E6jin4xXsvS6setz6QyuwpqURP6ohXGibp4Xgi3"}
+{"t":"2026-12-02T21:00:34.980Z","type":"collect","group":"FhjfC6oMKTZCi2AThdF6XS1EnQZRd3nEnzrwJntRcjGk","note":"failed to get info about account 5vGzWMeyt6bPkytT81fiFj9yg5xqCiSProK593SGiFPc: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-02T21:00:44.528Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"aa494ab4-8ae1-4a9c-be24-41e20cdc9611\" } \r\n"}
+{"t":"2026-12-02T21:01:06.143Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.1,"fair":0.146,"side":"yes","usd":0.51}
+{"t":"2026-12-02T21:01:07.922Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.1,"fair":0.145,"side":"yes","usd":0.5}
+{"t":"2026-12-02T21:02:11.334Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:02:32.682Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.1,"fair":0.141,"side":"yes","usd":0.45}
+{"t":"2026-12-02T21:05:18.458Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:06:42.129Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.132,"fair":0.189,"side":"yes","usd":0.68}
+{"t":"2026-12-02T21:06:44.257Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"73.03-73.28","market":0.1,"fair":0.053,"side":"no","usd":5.22}
+{"t":"2026-12-02T21:08:28.667Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:11:13.563Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.172,"fair":0.124,"side":"no","usd":3.11}
+{"t":"2026-12-02T21:11:35.957Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:14:41.735Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:17:47.877Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:19:52.027Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.138,"fair":0.18,"side":"yes","usd":0.48}
+{"t":"2026-12-02T21:20:35.889Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.131,"fair":0.174,"side":"yes","usd":0.48}
+{"t":"2026-12-02T21:20:58.537Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:21:49.519Z","type":"error","where":"positions","msg":"failed to get info about account 2omptVDVNmpFVKYedU1j15vmemv1LBnNsffUca4PPMHD: TypeError: fetch failed"}
+{"t":"2026-12-02T21:24:14.654Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x1. \nLogs: \n[\n  \"Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]\",\n  \"Program log: Instruction: DepositLiquidity\",\n  \"Program 11111111111111111111111111111111 invoke [2]"}
+{"t":"2026-12-02T21:25:18.112Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"yUgo5zAmR2bMiciTszfbQkR2ZaSr5CvQRHoQQtHQK5UefnztK11B4T6Nnp34dEcQhjwANzgAABfw8z323DhNpAQ\",\"amount"}
+{"t":"2026-12-02T21:27:42.150Z","type":"open","series":"1h","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","endTs":1796248800,"spot":72.18468719,"vol":0.5170432408467908,"edges":[71.85,71.99,72.09,72.18,72.28,72.38,72.52],"legs":["2bAqZqzSJZJamB9pEcmmKfxi4EpuvCS8ZYSCvqVe7iCx","4o77Y1b1ev9dW8M7dWiH7c8jjFMx3Pa6N36fisNnzH29","8nG1gZL8DM844iu4JWY2TiEQDXgQvWQ5Ardfd4UHA6JU","3oD3rRandU1368bz6JWCDGheZqRecWs7YxNuDJ3GxDsS","9ydjX9bTvN4nVXJmQJQ6o8nNGsNUkhX4RQgQcHcf5WSF","FG2jYiPQUcbT5Xr1da7cAMTRrnvnEnG7fqV4av9dRgnR","ERT8qCiba3RSfVZQboifEqrficy4Qd49DFrf8ark86AV","9qkXLaTdmTPPA8Nd7CoDQijspczoiTkB8cpaQqGabf7R"]}
+{"t":"2026-12-02T21:29:05.526Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.125,"fair":0.169,"side":"yes","usd":0.63}
+{"t":"2026-12-02T21:31:31.870Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.156,"fair":0.111,"side":"no","usd":3.77}
+{"t":"2026-12-02T21:32:15.110Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.125,"fair":0.298,"side":"yes","usd":2.61}
+{"t":"2026-12-02T21:32:17.025Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.85-71.99","market":0.125,"fair":0.197,"side":"yes","usd":1.01}
+{"t":"2026-12-02T21:32:19.060Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.28-72.38","market":0.125,"fair":0.068,"side":"no","usd":6.16}
+{"t":"2026-12-02T21:32:27.715Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"e4928521-8cfb-4975-8ad7-fe3d86966e62\" } \r\n"}
+{"t":"2026-12-02T21:32:49.355Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.246,"fair":0.337,"side":"yes","usd":1.63}
+{"t":"2026-12-02T21:32:51.547Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.168,"fair":0.267,"side":"yes","usd":1.21}
+{"t":"2026-12-02T21:33:00.976Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.8-73.03","market":0.1,"fair":0.047,"side":"no","usd":5.54}
+{"t":"2026-12-02T21:33:23.792Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.31,"fair":0.376,"side":"yes","usd":1.29}
+{"t":"2026-12-02T21:33:25.832Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.18-72.28","market":0.125,"fair":0.081,"side":"no","usd":4.53}
+{"t":"2026-12-02T21:33:36.097Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.161,"fair":0.209,"side":"yes","usd":0.56}
+{"t":"2026-12-02T21:33:58.424Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.356,"fair":0.529,"side":"yes","usd":3.89}
+{"t":"2026-12-02T21:34:00.387Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.28-72.38","market":0.085,"fair":0.025,"side":"no","usd":9.71}
+{"t":"2026-12-02T21:34:02.372Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.09-72.18","market":0.125,"fair":0.07,"side":"no","usd":5.74}
+{"t":"2026-12-02T21:34:11.031Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"aba69bcf-d83e-4426-b285-9f1efba16487\" } \r\n"}
+{"t":"2026-12-02T21:34:32.568Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.477,"fair":0.586,"side":"yes","usd":2.94}
+{"t":"2026-12-02T21:34:34.620Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.18-72.28","market":0.094,"fair":0.038,"side":"no","usd":7.89}
+{"t":"2026-12-02T21:34:44.290Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.237,"fair":0.361,"side":"yes","usd":1.73}
+{"t":"2026-12-02T21:35:06.910Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.553,"fair":0.734,"side":"yes","usd":6.04}
+{"t":"2026-12-02T21:35:08.812Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.99-72.09","market":0.125,"fair":0.062,"side":"no","usd":6.64}
+{"t":"2026-12-02T21:35:10.735Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.09-72.18","market":0.086,"fair":0.031,"side":"no","usd":8.35}
+{"t":"2026-12-02T21:35:19.351Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"831146a2-e2d2-4235-9cc7-f3965f9479ff\" } \r\n"}
+{"t":"2026-12-02T21:35:41.112Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.324,"fair":0.407,"side":"yes","usd":1.33}
+{"t":"2026-12-02T21:35:42.871Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.6-72.8","market":0.1,"fair":0.037,"side":"no","usd":6.79}
+{"t":"2026-12-02T21:35:53.093Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"73.03-73.28","market":0.067,"fair":0.012,"side":"no","usd":9.28}
+{"t":"2026-12-02T21:36:15.827Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.68,"fair":0.627,"side":"no","usd":0.99}
+{"t":"2026-12-02T21:36:59.039Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.643,"fair":0.763,"side":"yes","usd":4.62}
+{"t":"2026-12-02T21:37:00.829Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"72.18-72.28","market":0.055,"fair":0.013,"side":"no","usd":9.54}
+{"t":"2026-12-02T21:37:10.918Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.382,"fair":0.434,"side":"yes","usd":0.89}
+{"t":"2026-12-02T21:37:33.445Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.39-72.6","market":0.1,"fair":0.059,"side":"no","usd":4.07}
+{"t":"2026-12-02T21:37:35.494Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.8-73.03","market":0.063,"fair":0.022,"side":"no","usd":6.62}
+{"t":"2026-12-02T21:38:18.629Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.727,"fair":0.77,"side":"yes","usd":1.92}
+{"t":"2026-12-02T21:39:22.100Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.757,"fair":0.716,"side":"no","usd":0.62}
+{"t":"2026-12-02T21:40:05.355Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.728,"fair":0.666,"side":"no","usd":0.98}
+{"t":"2026-12-02T21:40:28.536Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.685,"fair":0.732,"side":"yes","usd":1.76}
+{"t":"2026-12-02T21:42:13.205Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.718,"fair":0.775,"side":"yes","usd":2.25}
+{"t":"2026-12-02T21:42:35.920Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.758,"fair":0.823,"side":"yes","usd":2.95}
+{"t":"2026-12-02T21:42:37.793Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.85-71.99","market":0.176,"fair":0.12,"side":"no","usd":3.37}
+{"t":"2026-12-02T21:42:39.733Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.99-72.09","market":0.081,"fair":0.037,"side":"no","usd":5.64}
+{"t":"2026-12-02T21:42:48.341Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"f4b90182-c235-452b-b533-75c6f61add6b\" } \r\n"}
+{"t":"2026-12-02T21:43:10.447Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.803,"fair":0.756,"side":"no","usd":0.59}
+{"t":"2026-12-02T21:44:14.197Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.77,"fair":0.823,"side":"yes","usd":2.37}
+{"t":"2026-12-02T21:44:37.164Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.807,"fair":0.884,"side":"yes","usd":4.19}
+{"t":"2026-12-02T21:44:39.331Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.85-71.99","market":0.137,"fair":0.087,"side":"no","usd":3.61}
+{"t":"2026-12-02T21:44:49.498Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.418,"fair":0.474,"side":"yes","usd":1}
+{"t":"2026-12-02T21:45:52.959Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"<71.85","market":0.861,"fair":0.97,"side":"yes","usd":8.96}
+{"t":"2026-12-02T21:45:55.211Z","type":"mm","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","leg":"71.85-71.99","market":0.102,"fair":0.01,"side":"no","usd":10.54}
+{"t":"2026-12-02T21:46:05.031Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.457,"fair":0.634,"side":"yes","usd":3.74}
+{"t":"2026-12-02T21:46:27.466Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.581,"fair":0.648,"side":"yes","usd":1.72}
+{"t":"2026-12-02T21:46:29.301Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.18-72.39","market":0.1,"fair":0.041,"side":"no","usd":6.08}
+{"t":"2026-12-02T21:46:39.448Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.39-72.6","market":0.071,"fair":0.022,"side":"no","usd":6.97}
+{"t":"2026-12-02T21:47:02.068Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.6-72.8","market":0.056,"fair":0.011,"side":"no","usd":8.52}
+{"t":"2026-12-02T21:47:04.127Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.128,"fair":0.086,"side":"no","usd":3.13}
+{"t":"2026-12-02T21:48:28.294Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.628,"fair":0.55,"side":"no","usd":1.29}
+{"t":"2026-12-02T21:49:32.402Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.574,"fair":0.504,"side":"no","usd":1.27}
+{"t":"2026-12-02T21:50:36.094Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.525,"fair":0.47,"side":"no","usd":1.08}
+{"t":"2026-12-02T21:52:00.370Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.486,"fair":0.545,"side":"yes","usd":1.19}
+{"t":"2026-12-02T21:52:43.926Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.528,"fair":0.573,"side":"yes","usd":0.99}
+{"t":"2026-12-02T21:53:06.423Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.559,"fair":0.612,"side":"yes","usd":1.21}
+{"t":"2026-12-02T21:56:14.017Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.596,"fair":0.533,"side":"no","usd":1.06}
+{"t":"2026-12-02T21:56:56.912Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.552,"fair":0.51,"side":"no","usd":0.76}
+{"t":"2026-12-02T21:59:01.022Z","type":"error","where":"open","series":"1h","msg":"Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177c. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program GV1FMGHRYBjQLaghE5fnGuYC"}
+{"t":"2026-12-02T21:59:42.470Z","type":"open","series":"1h","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","endTs":1796252400,"spot":71.58209684,"vol":0.534621402653854,"edges":[71.11,71.31,71.45,71.58,71.71,71.86,72.06],"legs":["Cyzjfg215x2B8xFxPeku2rTiahr746Dua72NwTUPRLv4","YLsbUsAgYLkEcuQ6qq4AUYGu4m4NP9cKJZ8RDMsaR8V","CXHiFHHv99MRZHTVekS3VnmPMmbgKhjhx46hXWxLU6Dc","EiyNufPy17JiP2oi7RxqYm1LVGzbRqiaCi3L3p4aorsq","6ZxAgv1FpYpeyJtGc2Bp4Cykgb18CXCqRGXH3dYYtnFU","Fhe4pw9Y94xiwVwMXpaybXhhooasHa8XxRVUDbA3iD6p","CjCEzwURB3BSvwJWppwWNiCBCAZD6enr3p6pqtFXN2DV","8KfkZanvKR5tFpPN9TK2VvPfEB8hg1GiDafSG2pQnVqB"]}
+{"t":"2026-12-02T22:00:25.537Z","type":"settle","series":"1h","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","endTs":1796248800,"price":71.49465615,"publishTime":1796248816,"bin":0,"label":"<71.85","memoSig":"5TfLVAfRWR7nub1JoaZVsSbZrVQ6EiJ6nBaKAKse1uLD9NX8ikU3cKkKwKmnDwMYNEd3kJCo8kZt77TWn7togrrm"}
+{"t":"2026-12-02T22:00:49.854Z","type":"collect","group":"94vYCSeZAL77D8vCvwwbma5rcb9Cdmw9gcQCpmiTgApL","note":"failed to get info about account 6zHCMZzzmi9Gukm6iZyS82F4wwDXXKLJUSD4LG4fgq15: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-02T22:01:00.199Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.125,"fair":0.171,"side":"yes","usd":0.68}
+{"t":"2026-12-02T22:01:26.237Z","type":"cancel-incomplete","group":"J6ryZW8p3xd5mbjcq4wuDhNKmBvWxKgYDfi9pm4qyNp"}
+{"t":"2026-12-02T22:01:27.363Z","type":"cancel-incomplete","group":"3YgnGyc2g1PpUEFNA9hfXyDiT8NuZ2aNrK1UgzubZxxW"}
+{"t":"2026-12-02T22:01:28.387Z","type":"cancel-incomplete","group":"5iT2eTuyFZPd28Cz6mkQQmi2MnfJYPu2HT24ecKFMPb7"}
+{"t":"2026-12-02T22:01:29.309Z","type":"cancel-incomplete","group":"5xkjNYPbsHXKghtEyxtJxXi22cLM49K16p7uQ5LtG16V"}
+{"t":"2026-12-02T22:01:30.231Z","type":"cancel-incomplete","group":"6TTkLkt5BuSMbdDzpB51PTYDbY8FPWMUXPp2VZ6EY3YH"}
+{"t":"2026-12-02T22:01:31.152Z","type":"cancel-incomplete","group":"9NCoKStzXgckXk2RmcyiNy98ehHtvEADhYuKNNmw2wZs"}
+{"t":"2026-12-02T22:01:32.176Z","type":"cancel-incomplete","group":"E7HSbkHL9DsaBrHPkTwRzd5c1gmzVfdKkb3iTtYENVLV"}
+{"t":"2026-12-02T22:01:32.767Z","type":"cancel-incomplete","group":"EnVMpf42NqKb17YCkArh51YNeYkY54ao13Qaeft5S3F4"}
+{"t":"2026-12-02T22:01:33.549Z","type":"cancel-incomplete","group":"F6Nk9V4nCQy8sJ8GZ1GCQNMz7GAeU1S4jx8ySu2c4fB1"}
+{"t":"2026-12-02T22:01:41.504Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"d36970ea-0b59-428d-93ad-46d1a41703a0\" } \r\n"}
+{"t":"2026-12-02T22:02:02.998Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.157,"fair":0.113,"side":"no","usd":3.9}
+{"t":"2026-12-02T22:02:04.944Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.523,"fair":0.482,"side":"no","usd":0.76}
+{"t":"2026-12-02T22:02:15.199Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.195,"fair":0.235,"side":"yes","usd":0.44}
+{"t":"2026-12-02T22:03:18.958Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.494,"fair":0.447,"side":"no","usd":0.94}
+{"t":"2026-12-02T22:03:20.927Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.099,"fair":0.141,"side":"yes","usd":0.38}
+{"t":"2026-12-02T22:04:45.217Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.126,"fair":0.067,"side":"no","usd":6.65}
+{"t":"2026-12-02T22:04:47.551Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.461,"fair":0.409,"side":"no","usd":1.1}
+{"t":"2026-12-02T22:06:52.797Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.425,"fair":0.47,"side":"yes","usd":0.75}
+{"t":"2026-12-02T22:08:37.610Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.457,"fair":0.5,"side":"yes","usd":0.76}
+{"t":"2026-12-02T22:09:00.388Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.085,"fair":0.137,"side":"yes","usd":0.66}
+{"t":"2026-12-02T22:09:02.776Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.487,"fair":0.536,"side":"yes","usd":0.91}
+{"t":"2026-12-02T22:10:06.539Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.122,"fair":0.176,"side":"yes","usd":0.73}
+{"t":"2026-12-02T22:10:08.791Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.125,"fair":0.172,"side":"yes","usd":0.63}
+{"t":"2026-12-02T22:10:18.919Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.521,"fair":0.583,"side":"yes","usd":1.24}
+{"t":"2026-12-02T22:10:50.243Z","type":"error","where":"positions","msg":"failed to get info about account 2omptVDVNmpFVKYedU1j15vmemv1LBnNsffUca4PPMHD: TypeError: fetch failed"}
+{"t":"2026-12-02T22:10:52.004Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.565,"fair":0.608,"side":"yes","usd":0.94}
+{"t":"2026-12-02T22:11:14.260Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.595,"fair":0.546,"side":"no","usd":0.77}
+{"t":"2026-12-02T22:13:20.169Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.16,"fair":0.103,"side":"no","usd":4.59}
+{"t":"2026-12-02T22:13:22.432Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.561,"fair":0.503,"side":"no","usd":0.96}
+{"t":"2026-12-02T22:13:44.960Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.12,"fair":0.073,"side":"no","usd":4.77}
+{"t":"2026-12-02T22:13:47.315Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.158,"fair":0.113,"side":"no","usd":3.52}
+{"t":"2026-12-02T22:13:57.117Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.52,"fair":0.456,"side":"no","usd":1.18}
+{"t":"2026-12-02T22:20:09.234Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.125,"fair":0.167,"side":"yes","usd":0.51}
+{"t":"2026-12-02T22:20:11.422Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.087,"fair":0.046,"side":"no","usd":5.31}
+{"t":"2026-12-02T22:20:21.251Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.475,"fair":0.424,"side":"no","usd":0.98}
+{"t":"2026-12-02T22:20:43.779Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.126,"fair":0.082,"side":"no","usd":3.95}
+{"t":"2026-12-02T22:20:46.025Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.223,"fair":0.263,"side":"yes","usd":0.43}
+{"t":"2026-12-02T22:24:13.597Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.439,"fair":0.487,"side":"yes","usd":0.76}
+{"t":"2026-12-02T22:25:58.354Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.58-71.71","market":0.125,"fair":0.166,"side":"yes","usd":0.46}
+{"t":"2026-12-02T22:26:21.619Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"4vSJwjJ6oasMK7CQySoToentSqpf6neYV4eQP9AyTKdDW689usS89DT1TBbji5LAAuHWQtQZS4oL1u69a7iRnUYF\",\"amoun"}
+{"t":"2026-12-02T22:27:04.302Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.125,"fair":0.168,"side":"yes","usd":0.47}
+{"t":"2026-12-02T22:27:06.247Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.095,"fair":0.136,"side":"yes","usd":0.41}
+{"t":"2026-12-02T22:28:30.511Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.125,"fair":0.168,"side":"yes","usd":0.46}
+{"t":"2026-12-02T22:28:32.672Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.473,"fair":0.542,"side":"yes","usd":1.15}
+{"t":"2026-12-02T22:29:37.380Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.124,"fair":0.179,"side":"yes","usd":0.58}
+{"t":"2026-12-02T22:29:39.437Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.059,"fair":0.102,"side":"yes","usd":0.38}
+{"t":"2026-12-02T22:29:49.575Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.521,"fair":0.573,"side":"yes","usd":0.94}
+{"t":"2026-12-02T22:30:12.308Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.155,"fair":0.109,"side":"no","usd":2.93}
+{"t":"2026-12-02T22:31:36.789Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.558,"fair":0.516,"side":"no","usd":0.63}
+{"t":"2026-12-02T22:32:20.002Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.089,"fair":0.048,"side":"no","usd":4.31}
+{"t":"2026-12-02T22:32:42.633Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.162,"fair":0.115,"side":"no","usd":2.82}
+{"t":"2026-12-02T22:32:44.783Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.123,"fair":0.167,"side":"yes","usd":0.44}
+{"t":"2026-12-02T22:32:54.819Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.528,"fair":0.484,"side":"no","usd":0.7}
+{"t":"2026-12-02T22:35:00.383Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.498,"fair":0.545,"side":"yes","usd":0.78}
+{"t":"2026-12-02T22:35:22.676Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.155,"fair":0.196,"side":"yes","usd":0.41}
+{"t":"2026-12-02T22:36:47.064Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.129,"fair":0.183,"side":"yes","usd":0.5}
+{"t":"2026-12-02T22:36:49.317Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.155,"fair":0.203,"side":"yes","usd":0.47}
+{"t":"2026-12-02T22:36:51.262Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.154,"fair":0.113,"side":"no","usd":2.35}
+{"t":"2026-12-02T22:36:59.967Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"88e065e7-982d-4129-937f-e47ecafd8ab1\" } \r\n"}
+{"t":"2026-12-02T22:37:42.360Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.53,"fair":0.587,"side":"yes","usd":1.01}
+{"t":"2026-12-02T22:38:25.225Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.167,"fair":0.215,"side":"yes","usd":0.47}
+{"t":"2026-12-02T22:38:27.523Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.57,"fair":0.616,"side":"yes","usd":0.86}
+{"t":"2026-12-02T22:39:10.837Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.125,"fair":0.079,"side":"no","usd":3.07}
+{"t":"2026-12-02T22:39:12.642Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.06,"fair":0.101,"side":"yes","usd":0.3}
+{"t":"2026-12-02T22:39:55.919Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.201,"fair":0.252,"side":"yes","usd":0.52}
+{"t":"2026-12-02T22:40:00.151Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.189,"fair":0.233,"side":"yes","usd":0.43}
+{"t":"2026-12-02T22:40:10.381Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.602,"fair":0.653,"side":"yes","usd":1.04}
+{"t":"2026-12-02T22:40:33.067Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.129,"fair":0.081,"side":"no","usd":2.77}
+{"t":"2026-12-02T22:41:36.656Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.089,"fair":0.152,"side":"yes","usd":0.48}
+{"t":"2026-12-02T22:41:38.808Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.58-71.71","market":0.154,"fair":0.094,"side":"no","usd":3.15}
+{"t":"2026-12-02T22:41:40.643Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.236,"fair":0.292,"side":"yes","usd":0.57}
+{"t":"2026-12-02T22:41:49.294Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"8458c581-6f36-4862-818b-b6a9e71d5351\" } \r\n"}
+{"t":"2026-12-02T22:42:10.859Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.133,"fair":0.202,"side":"yes","usd":0.57}
+{"t":"2026-12-02T22:42:12.804Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.71-71.86","market":0.093,"fair":0.026,"side":"no","usd":6.18}
+{"t":"2026-12-02T22:42:14.596Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.275,"fair":0.324,"side":"yes","usd":0.53}
+{"t":"2026-12-02T22:42:23.243Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"a2466dc3-fbe4-4750-872c-b8c6e003ace5\" } \r\n"}
+{"t":"2026-12-02T22:42:44.955Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.58-71.71","market":0.112,"fair":0.07,"side":"no","usd":2.81}
+{"t":"2026-12-02T22:42:47.007Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.638,"fair":0.723,"side":"yes","usd":1.94}
+{"t":"2026-12-02T22:42:56.836Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.251,"fair":0.189,"side":"no","usd":1.93}
+{"t":"2026-12-02T22:43:40.766Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.184,"fair":0.135,"side":"no","usd":2.01}
+{"t":"2026-12-02T22:43:43.525Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"72.18-72.39","market":0.059,"fair":0.017,"side":"no","usd":5.43}
+{"t":"2026-12-02T22:45:28.288Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.31,"fair":0.355,"side":"yes","usd":0.47}
+{"t":"2026-12-02T22:46:32.176Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.58-71.71","market":0.083,"fair":0.042,"side":"no","usd":3.24}
+{"t":"2026-12-02T22:46:34.233Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.698,"fair":0.752,"side":"yes","usd":1.39}
+{"t":"2026-12-02T22:46:44.166Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.095,"fair":0.051,"side":"no","usd":3.34}
+{"t":"2026-12-02T22:47:27.277Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.341,"fair":0.386,"side":"yes","usd":0.46}
+{"t":"2026-12-02T22:48:10.388Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.22,"fair":0.278,"side":"yes","usd":0.47}
+{"t":"2026-12-02T22:48:12.334Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.181,"fair":0.139,"side":"no","usd":1.46}
+{"t":"2026-12-02T22:49:16.084Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.152,"fair":0.073,"side":"no","usd":3.38}
+{"t":"2026-12-02T22:49:17.973Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.373,"fair":0.312,"side":"no","usd":1.06}
+{"t":"2026-12-02T22:49:19.813Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.26,"fair":0.313,"side":"yes","usd":0.43}
+{"t":"2026-12-02T22:49:28.418Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"958e48fc-bcee-4d6f-9382-52e506e4d260\" } \r\n"}
+{"t":"2026-12-02T22:49:50.024Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.149,"fair":0.192,"side":"yes","usd":0.27}
+{"t":"2026-12-02T22:49:51.798Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.736,"fair":0.692,"side":"no","usd":0.43}
+{"t":"2026-12-02T22:51:15.740Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.297,"fair":0.341,"side":"yes","usd":0.35}
+{"t":"2026-12-02T22:51:58.761Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.097,"fair":0.056,"side":"no","usd":2.14}
+{"t":"2026-12-02T22:52:41.891Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.33,"fair":0.383,"side":"yes","usd":0.41}
+{"t":"2026-12-02T22:53:25.271Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.367,"fair":0.459,"side":"yes","usd":0.74}
+{"t":"2026-12-02T22:53:27.217Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.179,"fair":0.109,"side":"no","usd":1.97}
+{"t":"2026-12-02T22:53:49.820Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.431,"fair":0.34,"side":"no","usd":1.07}
+{"t":"2026-12-02T22:53:51.948Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.328,"fair":0.399,"side":"yes","usd":0.51}
+{"t":"2026-12-02T22:53:53.840Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.13,"fair":0.187,"side":"yes","usd":0.28}
+{"t":"2026-12-02T22:54:02.474Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"1dad7bb8-019a-47e0-8d74-f17702c585df\" } \r\n"}
+{"t":"2026-12-02T22:54:24.214Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.368,"fair":0.413,"side":"yes","usd":0.33}
+{"t":"2026-12-02T22:54:46.841Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.4,"fair":0.349,"side":"no","usd":0.57}
+{"t":"2026-12-02T22:54:48.903Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.378,"fair":0.426,"side":"yes","usd":0.34}
+{"t":"2026-12-02T22:54:50.766Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"<71.11","market":0.068,"fair":0.023,"side":"no","usd":2.8}
+{"t":"2026-12-02T22:54:59.375Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"52b4f46d-ccee-4dab-868a-c3e1ded75a7f\" } \r\n"}
+{"t":"2026-12-02T22:55:21.256Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.364,"fair":0.494,"side":"yes","usd":0.9}
+{"t":"2026-12-02T22:55:23.180Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.17,"fair":0.084,"side":"no","usd":2.22}
+{"t":"2026-12-02T22:55:25.020Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.411,"fair":0.366,"side":"no","usd":0.47}
+{"t":"2026-12-02T22:55:33.690Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"85067322-3f3f-4b51-9410-7a85f75f63f6\" } \r\n"}
+{"t":"2026-12-02T22:55:55.278Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.31-71.45","market":0.379,"fair":0.448,"side":"yes","usd":0.44}
+{"t":"2026-12-02T22:55:57.325Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.455,"fair":0.399,"side":"no","usd":0.49}
+{"t":"2026-12-02T22:55:59.070Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.58-71.71","market":0.054,"fair":0.01,"side":"no","usd":3.25}
+{"t":"2026-12-02T22:56:07.680Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"95a602c2-9f3f-4137-92e8-5dae0f5a10d2\" } \r\n"}
+{"t":"2026-12-02T22:56:49.830Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.11-71.31","market":0.416,"fair":0.487,"side":"yes","usd":0.43}
+{"t":"2026-12-02T22:56:51.825Z","type":"mm","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","leg":"71.45-71.58","market":0.109,"fair":0.065,"side":"no","usd":1.3}
+{"t":"2026-12-02T22:58:56.845Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.705,"fair":0.75,"side":"yes","usd":1.06}
+{"t":"2026-12-02T22:59:38.386Z","type":"open","series":"1h","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","endTs":1796256000,"spot":71.29626909,"vol":0.4972472076147431,"edges":[70.86,71.04,71.17,71.3,71.42,71.55,71.74],"legs":["CmQtrTvCVRSV7HKz6AUFbiu326G6rrJ1XsGfaHRuDDSP","GvD2nY7Zq9i1z9Dhx3mS1PKmpgJFQgYBHBdes4tKo8vQ","AejiiGZuyPKpkwwWQhY1nNbdkwc7g5YFiPWPod1RHBHY","Ged958S86fvcGma3bmeLkQYDovfEfPpkwnZTJAhwcwr","4tGcdqpSM7D69nPVuFa8vNrZjYg5uv1K7WugvVBKdX6V","J8ufk1mdn1nk3hmLrELgRj3mPCzFMBcdxB8UDTNXqvuQ","384haY5GKimA6mLpAr4LsGcjAaH54SEEYbRfZJdnCzpA","FUFrXWTqYbWjoeKWmDhXB2ok3nmz3ikptNeCn2Dj8DQu"]}
+{"t":"2026-12-02T23:00:21.288Z","type":"settle","series":"1h","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","endTs":1796252400,"price":71.21745599,"publishTime":1796252411,"bin":1,"label":"71.11-71.31","memoSig":"61aToLAoBmfr7D6XZQT4yUdxqFpWZfZ8XStQAABrrNU7sMoNBhH2krarJtKTxgTTv14H1rsCkdcoNj7W7GaV1FNo"}
+{"t":"2026-12-02T23:00:44.790Z","type":"collect","group":"2CS3YFY7Z33vH9R3x8d3UkcC2vaEZ6KSgsH8Vv6vL2U1","note":"failed to get info about account EXrrZYYwTyBrn7gu2RgVQHemYbcQKp4G8vi4poMawFPU: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-02T23:00:50.612Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.125,"fair":0.17,"side":"yes","usd":0.66}
+{"t":"2026-12-02T23:01:00.340Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.737,"fair":0.812,"side":"yes","usd":2}
+{"t":"2026-12-02T23:01:02.285Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.208,"fair":0.149,"side":"no","usd":1.93}
+{"t":"2026-12-02T23:01:24.854Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.157,"fair":0.294,"side":"yes","usd":2.29}
+{"t":"2026-12-02T23:01:26.843Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.125,"fair":0.183,"side":"yes","usd":0.85}
+{"t":"2026-12-02T23:01:28.798Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.42-71.55","market":0.125,"fair":0.073,"side":"no","usd":5.89}
+{"t":"2026-12-02T23:01:37.512Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"f453027e-f77b-448c-99bf-10ec65b2d27f\" } \r\n"}
+{"t":"2026-12-02T23:01:59.075Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.789,"fair":0.879,"side":"yes","usd":3.01}
+{"t":"2026-12-02T23:02:00.956Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.167,"fair":0.101,"side":"no","usd":2.66}
+{"t":"2026-12-02T23:02:11.415Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.92-72.18","market":0.064,"fair":0.017,"side":"no","usd":5.04}
+{"t":"2026-12-02T23:02:34.335Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.852,"fair":0.899,"side":"yes","usd":2.04}
+{"t":"2026-12-02T23:03:17.299Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.253,"fair":0.177,"side":"no","usd":4.45}
+{"t":"2026-12-02T23:03:19.298Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.885,"fair":0.829,"side":"no","usd":0.37}
+{"t":"2026-12-02T23:05:24.841Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.2,"fair":0.245,"side":"yes","usd":0.75}
+{"t":"2026-12-02T23:05:26.786Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.845,"fair":0.886,"side":"yes","usd":1.64}
+{"t":"2026-12-02T23:05:49.725Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.231,"fair":0.166,"side":"no","usd":4.06}
+{"t":"2026-12-02T23:05:51.807Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.874,"fair":0.829,"side":"no","usd":0.3}
+{"t":"2026-12-02T23:06:14.301Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.185,"fair":0.139,"side":"no","usd":3.4}
+{"t":"2026-12-02T23:06:16.553Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.842,"fair":0.802,"side":"no","usd":0.28}
+{"t":"2026-12-02T23:07:20.655Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.121,"fair":0.166,"side":"yes","usd":0.28}
+{"t":"2026-12-02T23:08:45.035Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.814,"fair":0.858,"side":"yes","usd":1.46}
+{"t":"2026-12-02T23:09:27.832Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.153,"fair":0.224,"side":"yes","usd":1.05}
+{"t":"2026-12-02T23:09:29.790Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.152,"fair":0.097,"side":"no","usd":2.24}
+{"t":"2026-12-02T23:09:40.229Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.845,"fair":0.888,"side":"yes","usd":1.66}
+{"t":"2026-12-02T23:10:43.975Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.203,"fair":0.322,"side":"yes","usd":1.96}
+{"t":"2026-12-02T23:10:46.071Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.3-71.42","market":0.125,"fair":0.085,"side":"no","usd":4.04}
+{"t":"2026-12-02T23:10:55.985Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.875,"fair":0.936,"side":"yes","usd":2.99}
+{"t":"2026-12-02T23:11:18.532Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.113,"fair":0.071,"side":"no","usd":2.17}
+{"t":"2026-12-02T23:12:43.028Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.286,"fair":0.344,"side":"yes","usd":1.06}
+{"t":"2026-12-02T23:12:44.958Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.165,"fair":0.21,"side":"yes","usd":0.64}
+{"t":"2026-12-02T23:13:07.487Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.327,"fair":0.283,"side":"no","usd":1.75}
+{"t":"2026-12-02T23:13:51.417Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.296,"fair":0.359,"side":"yes","usd":1.15}
+{"t":"2026-12-02T23:13:53.670Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.083,"fair":0.043,"side":"no","usd":2.75}
+{"t":"2026-12-02T23:14:57.671Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.34,"fair":0.455,"side":"yes","usd":2.33}
+{"t":"2026-12-02T23:14:59.709Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.42-71.55","market":0.089,"fair":0.032,"side":"no","usd":8.3}
+{"t":"2026-12-02T23:15:01.634Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.3-71.42","market":0.097,"fair":0.054,"side":"no","usd":5.36}
+{"t":"2026-12-02T23:15:10.344Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"73b73dd2-9057-4145-a97e-aca00f2362b6\" } \r\n"}
+{"t":"2026-12-02T23:15:32.282Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"<71.57","market":0.918,"fair":0.965,"side":"yes","usd":3.29}
+{"t":"2026-12-02T23:15:55.210Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.421,"fair":0.379,"side":"no","usd":1.27}
+{"t":"2026-12-02T23:16:59.246Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.392,"fair":0.34,"side":"no","usd":1.69}
+{"t":"2026-12-02T23:18:02.914Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.356,"fair":0.289,"side":"no","usd":2.4}
+{"t":"2026-12-02T23:18:25.544Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.309,"fair":0.263,"side":"no","usd":1.84}
+{"t":"2026-12-02T23:19:29.186Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.277,"fair":0.351,"side":"yes","usd":1.23}
+{"t":"2026-12-02T23:20:32.726Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.329,"fair":0.387,"side":"yes","usd":1.05}
+{"t":"2026-12-02T23:21:15.694Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.369,"fair":0.484,"side":"yes","usd":2.27}
+{"t":"2026-12-02T23:21:17.782Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.17-71.3","market":0.125,"fair":0.084,"side":"no","usd":3.68}
+{"t":"2026-12-02T23:21:27.511Z","type":"mm","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","leg":"71.57-71.92","market":0.055,"fair":0.014,"side":"no","usd":3.99}
+{"t":"2026-12-02T23:21:50.141Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.449,"fair":0.721,"side":"yes","usd":7.04}
+{"t":"2026-12-02T23:21:52.496Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.17-71.3","market":0.096,"fair":0.033,"side":"no","usd":8.04}
+{"t":"2026-12-02T23:21:54.571Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.04-71.17","market":0.125,"fair":0.065,"side":"no","usd":5.61}
+{"t":"2026-12-02T23:22:03.253Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"f2435bdc-f930-4368-b2e7-32282c6443af\" } \r\n"}
+{"t":"2026-12-02T23:22:24.855Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.639,"fair":0.945,"side":"yes","usd":13.89}
+{"t":"2026-12-02T23:22:27.108Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.197,"fair":0.041,"side":"no","usd":11.46}
+{"t":"2026-12-02T23:22:28.930Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.04-71.17","market":0.083,"fair":0.01,"side":"no","usd":11.75}
+{"t":"2026-12-02T23:22:37.560Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"2e83f31c-fb4e-4a90-be34-a29a1506f998\" } \r\n"}
+{"t":"2026-12-02T23:22:59.087Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.3-71.42","market":0.067,"fair":0.01,"side":"no","usd":10.72}
+{"t":"2026-12-02T23:23:00.890Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"71.17-71.3","market":0.052,"fair":0.01,"side":"no","usd":9.55}
+{"t":"2026-12-02T23:23:44.215Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.853,"fair":0.813,"side":"no","usd":0.48}
+{"t":"2026-12-02T23:24:47.909Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.088,"fair":0.138,"side":"yes","usd":0.52}
+{"t":"2026-12-02T23:24:49.957Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.825,"fair":0.782,"side":"no","usd":0.55}
+{"t":"2026-12-02T23:25:12.383Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.795,"fair":0.734,"side":"no","usd":0.82}
+{"t":"2026-12-02T23:25:34.911Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.752,"fair":0.837,"side":"yes","usd":4.01}
+{"t":"2026-12-02T23:27:39.982Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"2CZTus6XcB5Cxt6bWMHouJsgLstSN2zzYpDXnssb3xx3SHDeJKDgJLWKRER8itmzpUGsgxUf5njV3edQWfkpepbT\",\"amoun"}
+{"t":"2026-12-02T23:29:04.116Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.812,"fair":0.868,"side":"yes","usd":3.15}
+{"t":"2026-12-02T23:30:28.392Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.123,"fair":0.08,"side":"no","usd":3.41}
+{"t":"2026-12-02T23:30:30.337Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.851,"fair":0.893,"side":"yes","usd":2.75}
+{"t":"2026-12-02T23:36:22.086Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.88,"fair":0.926,"side":"yes","usd":3.35}
+{"t":"2026-12-02T23:37:46.512Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.912,"fair":0.864,"side":"no","usd":0.4}
+{"t":"2026-12-02T23:40:33.325Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.878,"fair":0.932,"side":"yes","usd":3.62}
+{"t":"2026-12-02T23:44:21.310Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.093,"fair":0.052,"side":"no","usd":3.06}
+{"t":"2026-12-02T23:46:47.147Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"<70.86","market":0.916,"fair":0.962,"side":"yes","usd":3.62}
+{"t":"2026-12-02T23:47:51.086Z","type":"mm","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","leg":"70.86-71.04","market":0.065,"fair":0.02,"side":"no","usd":4.52}
+{"t":"2026-12-02T23:59:30.183Z","type":"open","series":"1h","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","endTs":1796259600,"spot":70.52117,"vol":0.5003181660347695,"edges":[70.09,70.27,70.4,70.52,70.64,70.78,70.96],"legs":["5cZknM9qe85yjao7cuUU9KwUWskjgSZULyQhu8qVfnL9","EpxkCpD2taEYwnAKhcowKuC6VfGkdYz92EcnNeLNPuy6","HCCfSg8xArDyMCYGASyRo5QzfUU7ZALewkJrnCrFwkjM","BKWcwdUgxRuzgBBhJPWLtgzG5M21zXksqApf9Ti7KiWi","DGJF677TRSfNjiAfxtht5JxW2ThFf4nmRMo8cWt6c7jg","7CksX94TFbLUD1i7YNLvauPs1fKyRCeSZ5yP6JtpvYwp","D32DL43knKuS32aKu68Edw2YhXRFuXx6eSHcnCpT2d7Z","7mHYZq5FmmocaA2Fk1JLDJVpfgiSGHcUeBm3itQsrprw"]}
+{"t":"2026-12-02T23:59:58.345Z","type":"open","series":"1d","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","endTs":1796342400,"spot":70.46936345,"vol":0.49998961431685646,"edges":[68.14,68.93,69.51,70,70.47,70.94,71.44,72.04,72.87],"legs":["J2AzvyN1UDQLbCaL5QP65BEon8ub8cJTcFXXJkmZRgWb","5he4ncndLWDNQUAGj4pKfTELpFDWe6wBwaqBSeS9uvyc","A4eo8A2DbDchAjonQbYXUgUc58YuZ1hKiRdtvW5firBn","Cz8vGtNj1HqoGny8gqpTEopuu79MghBJcgoRZsAa1CEk","8T1yBivWwbmgMBqsR4rYRZ1tHA2hzKCG7iveftDPMJYh","HUia5A57Asof9d6CVH4WT2WJqKe2mQ3Am6TRj2U5HDpC","8ivdXp1NjaVspCghknUrRyQFwhYJCLCa89YNnNuPdH51","13oyrKKVghEz5FpD4wDFDqcKn8CYasAymTx5idMRp2j2","525S3PyH3S3ihuZCxfrxaTERNpKaN29VuT8hUnu15znq","3Cd3tcP5E8rmfXch9NoPUxrLopASD34ESFg8HN3j7GQ6"]}
+{"t":"2026-12-03T00:00:40.156Z","type":"cancel-incomplete","group":"ESujxKx3XvhnK7PDE3pUtBrp2GiSmmHJDCzkDboecNs4"}
+{"t":"2026-12-03T00:00:42.075Z","type":"settle","series":"1h","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","endTs":1796256000,"price":70.41826897,"publishTime":1796256029,"bin":0,"label":"<70.86","memoSig":"5RPpYVV9zcPDjkn9QNJKmdNK1823mjJSxdzfckr2vPRmDMy43cxdaQtbASmqgjqT3WwThXj5eTRVhbcED4CRwDHo"}
+{"t":"2026-12-03T00:01:22.011Z","type":"collect","group":"9zE9KX2Zu1YKg9MuneEj2zVgBxRkoMcofohadzxymfoq","note":"failed to get info about account Agc78U2yA9t72zCFzasrbUshZjhdSAY1W9hxoD3n6rkd: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T00:01:34.429Z","type":"settle","series":"1d","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","endTs":1796256000,"price":70.39774038,"publishTime":1796256060,"bin":0,"label":"<71.57","memoSig":"5oDYAZ1rsgYG14o1UR2hpWtsPLK6e3DLWuUnywK2TGg9esxgJZLE4Mh4Tf5RFbYAUxQcLyiwH5nskis8V5zwGma9"}
+{"t":"2026-12-03T00:02:01.273Z","type":"collect","group":"BCY1joEea1uPeMY4BXat64fGKU1EvFWg8hjWVxyjkZaA","note":"failed to get info about account 2ohQ5T6rKnxNExMm36fSXMQvG73FJ77vGuVVEn7FDwSv: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T00:02:12.941Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"f3a807fd-a9a2-484e-b21b-e9c2f99833e4\" } \r\n"}
+{"t":"2026-12-03T00:09:06.129Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.125,"fair":0.174,"side":"yes","usd":0.66}
+{"t":"2026-12-03T00:09:49.146Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.09-70.27","market":0.125,"fair":0.174,"side":"yes","usd":0.66}
+{"t":"2026-12-03T00:14:59.713Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.159,"fair":0.211,"side":"yes","usd":0.72}
+{"t":"2026-12-03T00:19:28.924Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.196,"fair":0.137,"side":"no","usd":3.6}
+{"t":"2026-12-03T00:19:51.547Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.155,"fair":0.107,"side":"no","usd":3.61}
+{"t":"2026-12-03T00:20:34.768Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.121,"fair":0.08,"side":"no","usd":3.76}
+{"t":"2026-12-03T00:20:57.604Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.09-70.27","market":0.159,"fair":0.108,"side":"no","usd":3.75}
+{"t":"2026-12-03T00:21:40.817Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.093,"fair":0.033,"side":"no","usd":7.68}
+{"t":"2026-12-03T00:21:42.762Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.125,"fair":0.179,"side":"yes","usd":0.64}
+{"t":"2026-12-03T00:21:52.388Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.09-70.27","market":0.123,"fair":0.075,"side":"no","usd":4.38}
+{"t":"2026-12-03T00:23:37.172Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.27-70.4","market":0.125,"fair":0.074,"side":"no","usd":4.53}
+{"t":"2026-12-03T00:23:39.601Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.09-70.27","market":0.09,"fair":0.046,"side":"no","usd":5.35}
+{"t":"2026-12-03T00:26:46.790Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"<70.09","market":0.051,"fair":0.011,"side":"no","usd":8.62}
+{"t":"2026-12-03T00:28:51.620Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"2ZzbDmCABUdYaadDsHQ14Pb38amshQvFrD1PhmsQqKho5sJZSwdpJpLTqvqzMtHySW4VGHjDoQVkN3bCYcKvBTTY\",\"amoun"}
+{"t":"2026-12-03T00:28:53.500Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.163,"fair":0.203,"side":"yes","usd":0.47}
+{"t":"2026-12-03T00:30:39.038Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.27-70.4","market":0.089,"fair":0.041,"side":"no","usd":5.44}
+{"t":"2026-12-03T00:30:40.827Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.4-70.52","market":0.125,"fair":0.077,"side":"no","usd":3.78}
+{"t":"2026-12-03T00:30:50.814Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.09-70.27","market":0.059,"fair":0.018,"side":"no","usd":7.08}
+{"t":"2026-12-03T00:33:57.891Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.52-70.64","market":0.125,"fair":0.169,"side":"yes","usd":0.43}
+{"t":"2026-12-03T00:36:23.607Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.191,"fair":0.232,"side":"yes","usd":0.44}
+{"t":"2026-12-03T00:39:51.987Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.52-70.64","market":0.156,"fair":0.11,"side":"no","usd":2.44}
+{"t":"2026-12-03T00:39:53.948Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.4-70.52","market":0.092,"fair":0.05,"side":"no","usd":3.59}
+{"t":"2026-12-03T00:40:37.240Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.27-70.4","market":0.055,"fair":0.015,"side":"no","usd":6}
+{"t":"2026-12-03T00:45:27.467Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.22,"fair":0.261,"side":"yes","usd":0.36}
+{"t":"2026-12-03T00:45:50.200Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.52-70.64","market":0.124,"fair":0.073,"side":"no","usd":2.82}
+{"t":"2026-12-03T00:45:51.948Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.249,"fair":0.201,"side":"no","usd":1.36}
+{"t":"2026-12-03T00:46:01.796Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.4-70.52","market":0.063,"fair":0.022,"side":"no","usd":4.56}
+{"t":"2026-12-03T00:46:24.682Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.216,"fair":0.166,"side":"no","usd":1.6}
+{"t":"2026-12-03T00:46:47.147Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.52-70.64","market":0.088,"fair":0.045,"side":"no","usd":3.23}
+{"t":"2026-12-03T00:47:09.628Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.1,"fair":0.06,"side":"no","usd":5.01}
+{"t":"2026-12-03T00:50:17.472Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.181,"fair":0.226,"side":"yes","usd":0.3}
+{"t":"2026-12-03T00:51:00.575Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.212,"fair":0.17,"side":"no","usd":1.1}
+{"t":"2026-12-03T00:52:04.181Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.183,"fair":0.113,"side":"no","usd":2.1}
+{"t":"2026-12-03T00:52:06.038Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.52-70.64","market":0.058,"fair":0.014,"side":"no","usd":4.05}
+{"t":"2026-12-03T00:53:50.835Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.134,"fair":0.092,"side":"no","usd":1.38}
+{"t":"2026-12-03T00:55:15.112Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.105,"fair":0.208,"side":"yes","usd":0.43}
+{"t":"2026-12-03T00:55:37.782Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.177,"fair":0.313,"side":"yes","usd":0.65}
+{"t":"2026-12-03T00:56:00.304Z","type":"mm","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","leg":"70.64-70.78","market":0.272,"fair":0.313,"side":"yes","usd":0.21}
+{"t":"2026-12-03T00:59:26.102Z","type":"open","series":"1h","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","endTs":1796263200,"spot":70.86667805,"vol":0.5080434392981454,"edges":[70.42,70.61,70.74,70.87,70.99,71.13,71.31],"legs":["7Lm72P2AukyGULUUXx3CNH6V2q71TeDFmGdHgcgtCH14","4VQeT8b3goNXKp7hirBv4Ser8QUEfG9FC4MsY3cyRJ9p","HjSRokdBAw3URmZNvRUNF3xNacpzVikpXMSh4GypyhZi","Eyiody5LHbiMa3zdU9dstWR2JrxBn9P767ZvGWnoxpmA","33bshwzJaTdV7aGbk2fqSsnUcuQKQrfwGXq59r2769R1","3HpPMPvrcwXWtSb2SoPZyaz6pCERjTaW7CDr2JBuU5TS","EVikE3FMNUWrLcqYPRPo5bueeCJ9nBJGc7dbkc3SHz1F","7hSm2iA8pZKhQiW8ApZ1UGHdJiC2gKTMGua3RDwQAGXR"]}
+{"t":"2026-12-03T01:00:29.523Z","type":"settle","series":"1h","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","endTs":1796259600,"price":70.83130728,"publishTime":1796259621,"bin":6,"label":"70.78-70.96","memoSig":"7jhvfGfDMyyzitjAXsPgBUaTJZjFfaXRPjUdW2qKbEaz4qKqvMfLmSHLmto8B5akQ2tZ9rEFzaZ7fzRBCy9XBfL"}
+{"t":"2026-12-03T01:00:53.840Z","type":"collect","group":"9pHV1RQ4RBvqU9evJwXKe5qtz6vS9Zj5QAZR9eMtEx1e","note":"failed to get info about account 6cZEvR4YtGp1LVQLXxmvdNY1UdnTLyajMMKdjiz8VRQC: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T01:02:06.189Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.125,"fair":0.076,"side":"no","usd":5.42}
+{"t":"2026-12-03T01:03:09.986Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.125,"fair":0.084,"side":"no","usd":4.43}
+{"t":"2026-12-03T01:03:53.291Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.091,"fair":0.05,"side":"no","usd":5.94}
+{"t":"2026-12-03T01:12:29.709Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.063,"fair":0.111,"side":"yes","usd":0.54}
+{"t":"2026-12-03T01:12:31.535Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.096,"fair":0.142,"side":"yes","usd":0.56}
+{"t":"2026-12-03T01:16:07.547Z","type":"error","where":"mm","msg":"Transaction was not confirmed in 30.00 seconds. It is unknown if it succeeded or failed. Check signature 4vxxC8Woa9qLMv2HwShyti2v7j5faGwnd95TeCGnSPzhhKAtvDFLM9awc6RYVX862cwiBdaMtAwk8VJ18FiwX31M using "}
+{"t":"2026-12-03T01:16:12.858Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.128,"fair":0.176,"side":"yes","usd":0.61}
+{"t":"2026-12-03T01:16:44.179Z","type":"error","where":"positions","msg":"failed to get info about account 2omptVDVNmpFVKYedU1j15vmemv1LBnNsffUca4PPMHD: TypeError: fetch failed"}
+{"t":"2026-12-03T01:17:06.499Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.138,"fair":0.095,"side":"no","usd":3.7}
+{"t":"2026-12-03T01:18:51.465Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.162,"fair":0.12,"side":"no","usd":3.02}
+{"t":"2026-12-03T01:19:14.093Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.107,"fair":0.058,"side":"no","usd":5.44}
+{"t":"2026-12-03T01:20:58.870Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.125,"fair":0.167,"side":"yes","usd":0.5}
+{"t":"2026-12-03T01:21:21.377Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.132,"fair":0.072,"side":"no","usd":5.36}
+{"t":"2026-12-03T01:21:23.723Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"<70.42","market":0.073,"fair":0.029,"side":"no","usd":6.79}
+{"t":"2026-12-03T01:24:51.299Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.61-70.74","market":0.125,"fair":0.076,"side":"no","usd":4.24}
+{"t":"2026-12-03T01:24:53.117Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.09,"fair":0.049,"side":"no","usd":4.84}
+{"t":"2026-12-03T01:27:39.636Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.155,"fair":0.195,"side":"yes","usd":0.46}
+{"t":"2026-12-03T01:30:05.160Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"4cgGpM8zgpsPYiL1c319L38tbBaUWoor1TNRLN29TBR5vQYUG1WaAzJL2uAz1kTnYQfXfG1XmhPnZ5K1hLjGEe4s\",\"amoun"}
+{"t":"2026-12-03T01:32:10.087Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.61-70.74","market":0.091,"fair":0.04,"side":"no","usd":5.47}
+{"t":"2026-12-03T01:32:12.032Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.42-70.61","market":0.061,"fair":0.018,"side":"no","usd":7.12}
+{"t":"2026-12-03T01:33:16.033Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.74-70.87","market":0.125,"fair":0.072,"side":"no","usd":4.05}
+{"t":"2026-12-03T01:33:59.274Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.1,"fair":0.055,"side":"no","usd":5.55}
+{"t":"2026-12-03T01:34:01.294Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.74-70.87","market":0.088,"fair":0.038,"side":"no","usd":5.42}
+{"t":"2026-12-03T01:34:10.922Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.87-70.99","market":0.125,"fair":0.076,"side":"no","usd":3.7}
+{"t":"2026-12-03T01:34:33.734Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.61-70.74","market":0.055,"fair":0.015,"side":"no","usd":6.95}
+{"t":"2026-12-03T01:35:37.310Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.87-70.99","market":0.09,"fair":0.146,"side":"yes","usd":0.48}
+{"t":"2026-12-03T01:35:39.194Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.74-70.87","market":0.053,"fair":0.095,"side":"yes","usd":0.33}
+{"t":"2026-12-03T01:39:47.849Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.74-70.87","market":0.083,"fair":0.038,"side":"no","usd":4.46}
+{"t":"2026-12-03T01:39:49.760Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.87-70.99","market":0.129,"fair":0.085,"side":"no","usd":2.77}
+{"t":"2026-12-03T01:41:55.095Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.183,"fair":0.119,"side":"no","usd":2.82}
+{"t":"2026-12-03T01:41:57.044Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.87-70.99","market":0.098,"fair":0.04,"side":"no","usd":4.84}
+{"t":"2026-12-03T01:45:04.130Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.74-70.87","market":0.051,"fair":0.01,"side":"no","usd":6.03}
+{"t":"2026-12-03T01:45:47.354Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.072,"fair":0.03,"side":"no","usd":7.15}
+{"t":"2026-12-03T01:45:49.331Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.138,"fair":0.043,"side":"no","usd":5.48}
+{"t":"2026-12-03T01:45:59.290Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.87-70.99","market":0.057,"fair":0.01,"side":"no","usd":6.21}
+{"t":"2026-12-03T01:47:23.714Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.072,"fair":0.131,"side":"yes","usd":0.35}
+{"t":"2026-12-03T01:48:27.397Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.113,"fair":0.181,"side":"yes","usd":0.44}
+{"t":"2026-12-03T01:49:51.788Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.161,"fair":0.087,"side":"no","usd":2.88}
+{"t":"2026-12-03T01:50:55.683Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.109,"fair":0.15,"side":"yes","usd":0.22}
+{"t":"2026-12-03T01:55:04.246Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.137,"fair":0.096,"side":"no","usd":1.21}
+{"t":"2026-12-03T01:55:26.945Z","type":"mm","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","leg":"70.99-71.13","market":0.108,"fair":0.025,"side":"no","usd":3.52}
+{"t":"2026-12-03T01:59:37.178Z","type":"open","series":"1h","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","endTs":1796266800,"spot":71.27552561,"vol":0.511397543786526,"edges":[70.83,71.01,71.15,71.28,71.4,71.54,71.73],"legs":["DS7bCSeShFKkaF6PDrSYupFnUtjYMxcEvZs5rtR3QEwq","GDkiVRKYDP7T1pent71988oHkcRYs4PXtMfxMVsj6amX","GKhQUdrkZuDGWyDmxfHvQezhfKFHiiX3HW6nZPCuspjU","GrMQhm6z8ZcTYUPHsjnopfSwUKSDuEP7piYwySa3whd7","F6XXd5bPtosHvVTK2YwMnv96giUBKBpskD48BEgN97wM","DkgeVxF2n9F4Yzmq1XvtkRYfokcKS4jQLuaJEpAzd8vr","8j9BjHpSkDRu1nhW8LsAGjUNZruFmCTG3UK191Sacfa8","7tAAhKwU46rDe6g4w9aGvyKqZBb5Cz5BEXirpNGT84Xj"]}
+{"t":"2026-12-03T02:00:40.599Z","type":"settle","series":"1h","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","endTs":1796263200,"price":71.24119415,"publishTime":1796263219,"bin":6,"label":"71.13-71.31","memoSig":"2HG3WHUwSBB4LdiJMG3GPBKDwFpXjZgL76p7q4GAPRPnDPb5ZzSRj2PF956q75FWDgtVMYa3gYfYKPzvVhKco31f"}
+{"t":"2026-12-03T02:01:05.029Z","type":"collect","group":"8JpNeFUv2J2Z9V7y473kkfvZGEeHWksA5HXEeztnbonf","note":"failed to get info about account 5h96CdYZ4LsHyEmzAMGkf7u7vmcvKj2UixQByBLuqEP7: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T02:01:13.490Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"4760e116-af8d-4dd0-85f9-705821dae73d\" } \r\n"}
+{"t":"2026-12-03T02:04:40.627Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.125,"fair":0.077,"side":"no","usd":5.25}
+{"t":"2026-12-03T02:14:18.678Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.091,"fair":0.14,"side":"yes","usd":0.59}
+{"t":"2026-12-03T02:15:22.474Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.126,"fair":0.187,"side":"yes","usd":0.8}
+{"t":"2026-12-03T02:15:24.507Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.125,"fair":0.176,"side":"yes","usd":0.66}
+{"t":"2026-12-03T02:16:07.326Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.125,"fair":0.166,"side":"yes","usd":0.51}
+{"t":"2026-12-03T02:17:32.524Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.169,"fair":0.226,"side":"yes","usd":0.78}
+{"t":"2026-12-03T02:17:34.469Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.4-71.54","market":0.125,"fair":0.083,"side":"no","usd":3.97}
+{"t":"2026-12-03T02:21:43.201Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.161,"fair":0.206,"side":"yes","usd":0.57}
+{"t":"2026-12-03T02:22:26.311Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.209,"fair":0.252,"side":"yes","usd":0.6}
+{"t":"2026-12-03T02:26:14.767Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.239,"fair":0.297,"side":"yes","usd":0.81}
+{"t":"2026-12-03T02:26:17.020Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.28-71.4","market":0.125,"fair":0.078,"side":"no","usd":3.95}
+{"t":"2026-12-03T02:26:26.645Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.4-71.54","market":0.095,"fair":0.049,"side":"no","usd":5.19}
+{"t":"2026-12-03T02:26:49.174Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.192,"fair":0.24,"side":"yes","usd":0.61}
+{"t":"2026-12-03T02:27:53.072Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.279,"fair":0.211,"side":"no","usd":2.73}
+{"t":"2026-12-03T02:27:54.997Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.154,"fair":0.194,"side":"yes","usd":0.46}
+{"t":"2026-12-03T02:28:17.645Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.231,"fair":0.181,"side":"no","usd":2.31}
+{"t":"2026-12-03T02:30:23.704Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.196,"fair":0.237,"side":"yes","usd":0.49}
+{"t":"2026-12-03T02:31:06.511Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"2niVRYvp8UDtSjwU16qzhpkVZVu9NZkedvckxErWc9AFgbXtWCPTx4XUUhfD77kjdoYjJVtyqSNxqxPjHrU3x4Ws\",\"amoun"}
+{"t":"2026-12-03T02:31:28.525Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.225,"fair":0.347,"side":"yes","usd":1.61}
+{"t":"2026-12-03T02:31:51.154Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.31,"fair":0.353,"side":"yes","usd":0.62}
+{"t":"2026-12-03T02:32:13.580Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.226,"fair":0.267,"side":"yes","usd":0.51}
+{"t":"2026-12-03T02:32:36.815Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.28-71.4","market":0.092,"fair":0.051,"side":"no","usd":4.16}
+{"t":"2026-12-03T02:34:01.101Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.34,"fair":0.281,"side":"no","usd":1.73}
+{"t":"2026-12-03T02:34:44.110Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.299,"fair":0.236,"side":"no","usd":2.07}
+{"t":"2026-12-03T02:36:08.693Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.255,"fair":0.212,"side":"no","usd":1.57}
+{"t":"2026-12-03T02:36:51.691Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.182,"fair":0.222,"side":"yes","usd":0.42}
+{"t":"2026-12-03T02:38:15.866Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.225,"fair":0.269,"side":"yes","usd":0.48}
+{"t":"2026-12-03T02:38:38.702Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.255,"fair":0.295,"side":"yes","usd":0.46}
+{"t":"2026-12-03T02:39:00.923Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.255,"fair":0.323,"side":"yes","usd":0.78}
+{"t":"2026-12-03T02:39:02.766Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.4-71.54","market":0.063,"fair":0.017,"side":"no","usd":6.34}
+{"t":"2026-12-03T02:40:27.043Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.303,"fair":0.236,"side":"no","usd":1.9}
+{"t":"2026-12-03T02:41:10.358Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.256,"fair":0.167,"side":"no","usd":3.05}
+{"t":"2026-12-03T02:41:12.133Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.125,"fair":0.171,"side":"yes","usd":0.38}
+{"t":"2026-12-03T02:41:55.211Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.21,"fair":0.251,"side":"yes","usd":0.39}
+{"t":"2026-12-03T02:42:17.635Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.194,"fair":0.132,"side":"no","usd":2.57}
+{"t":"2026-12-03T02:42:40.149Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.28-71.4","market":0.064,"fair":0.13,"side":"yes","usd":0.46}
+{"t":"2026-12-03T02:42:42.110Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.15,"fair":0.084,"side":"no","usd":3.53}
+{"t":"2026-12-03T02:42:51.873Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.283,"fair":0.219,"side":"no","usd":1.83}
+{"t":"2026-12-03T02:43:14.801Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.157,"fair":0.227,"side":"yes","usd":0.6}
+{"t":"2026-12-03T02:44:59.634Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.239,"fair":0.281,"side":"yes","usd":0.4}
+{"t":"2026-12-03T02:45:22.182Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.238,"fair":0.315,"side":"yes","usd":0.72}
+{"t":"2026-12-03T02:45:24.314Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.104,"fair":0.155,"side":"yes","usd":0.36}
+{"t":"2026-12-03T02:45:33.836Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.28-71.4","market":0.11,"fair":0.066,"side":"no","usd":2.76}
+{"t":"2026-12-03T02:46:16.512Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.206,"fair":0.149,"side":"no","usd":1.96}
+{"t":"2026-12-03T02:46:18.392Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.292,"fair":0.337,"side":"yes","usd":0.44}
+{"t":"2026-12-03T02:47:22.585Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.14,"fair":0.085,"side":"no","usd":2.61}
+{"t":"2026-12-03T02:47:24.476Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.324,"fair":0.274,"side":"no","usd":1.05}
+{"t":"2026-12-03T02:47:34.169Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.166,"fair":0.211,"side":"yes","usd":0.33}
+{"t":"2026-12-03T02:48:17.125Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.269,"fair":0.31,"side":"yes","usd":0.36}
+{"t":"2026-12-03T02:49:00.481Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.289,"fair":0.353,"side":"yes","usd":0.56}
+{"t":"2026-12-03T02:49:02.341Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.198,"fair":0.155,"side":"no","usd":1.32}
+{"t":"2026-12-03T02:50:06.121Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.298,"fair":0.338,"side":"yes","usd":0.34}
+{"t":"2026-12-03T02:51:30.245Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.101,"fair":0.06,"side":"no","usd":2.1}
+{"t":"2026-12-03T02:51:53.232Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.168,"fair":0.222,"side":"yes","usd":0.32}
+{"t":"2026-12-03T02:51:55.241Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.334,"fair":0.284,"side":"no","usd":0.82}
+{"t":"2026-12-03T02:52:05.234Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.326,"fair":0.375,"side":"yes","usd":0.39}
+{"t":"2026-12-03T02:52:27.879Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.299,"fair":0.253,"side":"no","usd":0.82}
+{"t":"2026-12-03T02:52:29.902Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.073,"fair":0.03,"side":"no","usd":2.97}
+{"t":"2026-12-03T02:52:39.840Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.206,"fair":0.246,"side":"yes","usd":0.25}
+{"t":"2026-12-03T02:53:22.814Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.267,"fair":0.41,"side":"yes","usd":1}
+{"t":"2026-12-03T02:53:24.570Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.235,"fair":0.127,"side":"no","usd":2.46}
+{"t":"2026-12-03T02:53:34.657Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.28-71.4","market":0.079,"fair":0.019,"side":"no","usd":3.99}
+{"t":"2026-12-03T02:53:57.134Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.367,"fair":0.44,"side":"yes","usd":0.55}
+{"t":"2026-12-03T02:53:59.082Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.159,"fair":0.106,"side":"no","usd":1.52}
+{"t":"2026-12-03T02:54:21.573Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.418,"fair":0.469,"side":"yes","usd":0.4}
+{"t":"2026-12-03T02:54:44.127Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.122,"fair":0.082,"side":"no","usd":1.35}
+{"t":"2026-12-03T02:55:06.559Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.453,"fair":0.525,"side":"yes","usd":0.58}
+{"t":"2026-12-03T02:55:29.098Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.361,"fair":0.269,"side":"no","usd":1.1}
+{"t":"2026-12-03T02:55:31.144Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"<70.83","market":0.043,"fair":0.12,"side":"yes","usd":0.26}
+{"t":"2026-12-03T02:55:40.873Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.504,"fair":0.576,"side":"yes","usd":0.62}
+{"t":"2026-12-03T02:56:03.297Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.297,"fair":0.211,"side":"no","usd":1.15}
+{"t":"2026-12-03T02:56:05.137Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.15-71.28","market":0.094,"fair":0.016,"side":"no","usd":3.59}
+{"t":"2026-12-03T02:56:15.151Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.556,"fair":0.627,"side":"yes","usd":0.64}
+{"t":"2026-12-03T02:56:38.218Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.237,"fair":0.321,"side":"yes","usd":0.38}
+{"t":"2026-12-03T02:57:00.679Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"71.01-71.15","market":0.296,"fair":0.223,"side":"no","usd":0.85}
+{"t":"2026-12-03T02:57:03.099Z","type":"mm","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","leg":"70.83-71.01","market":0.607,"fair":0.678,"side":"yes","usd":0.62}
+{"t":"2026-12-03T02:59:27.350Z","type":"open","series":"1h","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","endTs":1796270400,"spot":70.98474927,"vol":0.5029548311072364,"edges":[70.54,70.73,70.86,70.98,71.11,71.24,71.43],"legs":["AE1f9RmgWNQB4dBF5KXjsKFVJ6FJpoFytZk4GT9Ltyah","GhKvsDkLmUFNyQzMo2yKN1pQw4SqJHUuTLaqYbJhgrGu","99AqnugFgZdBWaY18CGVXVV2J17CiPKtfmodj2ws7rZE","6vFQiUZHzCfpWx5MN3jHYRRjtetbRmgEKYBVsyU5CyeA","D8m8Wtoe2PAURpspFDEqwt8R6uR3sF2qaBscMyVumfaT","TRyMZZWgGhbQ4xyxYHCq7UrCz5C7SC7M5zyTHfWpftw","9LdSy7jxKkCwuMZmcpsF4VGEXJNqAbDBoG68csgWkvnP","5cPEdW3ZjAJmpBzFsm563aeKTSrGASJNdoHavaVAsYD8"]}
+{"t":"2026-12-03T03:00:30.667Z","type":"settle","series":"1h","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","endTs":1796266800,"price":70.92356889,"publishTime":1796266805,"bin":1,"label":"70.83-71.01","memoSig":"5z9Jh6AxnFjCPtEHQGZHx1CuvJMUNoyT4CiJGw46vhyyiJiVogVUuTbkWPArpKuvJ775KhzcmsQgRoQRmLwLne5y"}
+{"t":"2026-12-03T03:00:54.690Z","type":"collect","group":"7ZV7FZoQnWzCGFSu1tyAceCQhTKGFgorGJveseDWGp7T","note":"failed to get info about account AVH37w3vvU6eMr9rcoN8DAvyvxnP7HYu2ouDyM9dp4a3: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T03:01:08.352Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.125,"fair":0.186,"side":"yes","usd":0.9}
+{"t":"2026-12-03T03:01:51.052Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.168,"fair":0.123,"side":"no","usd":3.75}
+{"t":"2026-12-03T03:05:18.414Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.136,"fair":0.193,"side":"yes","usd":0.83}
+{"t":"2026-12-03T03:05:20.257Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.125,"fair":0.173,"side":"yes","usd":0.68}
+{"t":"2026-12-03T03:07:25.445Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.176,"fair":0.117,"side":"no","usd":4.62}
+{"t":"2026-12-03T03:08:29.392Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.134,"fair":0.089,"side":"no","usd":4.37}
+{"t":"2026-12-03T03:10:54.700Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.159,"fair":0.115,"side":"no","usd":3.53}
+{"t":"2026-12-03T03:17:05.805Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.103,"fair":0.062,"side":"no","usd":4.61}
+{"t":"2026-12-03T03:21:13.921Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.125,"fair":0.165,"side":"yes","usd":0.48}
+{"t":"2026-12-03T03:21:57.043Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.128,"fair":0.084,"side":"no","usd":3.78}
+{"t":"2026-12-03T03:22:19.573Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.074,"fair":0.028,"side":"no","usd":7.04}
+{"t":"2026-12-03T03:22:21.511Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.125,"fair":0.167,"side":"yes","usd":0.48}
+{"t":"2026-12-03T03:26:29.828Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.097,"fair":0.154,"side":"yes","usd":0.59}
+{"t":"2026-12-03T03:26:31.672Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.125,"fair":0.167,"side":"yes","usd":0.46}
+{"t":"2026-12-03T03:26:41.807Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.042,"fair":0.083,"side":"yes","usd":0.35}
+{"t":"2026-12-03T03:31:10.508Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.153,"fair":0.193,"side":"yes","usd":0.44}
+{"t":"2026-12-03T03:31:53.823Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.73-70.86","market":0.125,"fair":0.171,"side":"yes","usd":0.47}
+{"t":"2026-12-03T03:32:15.947Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"3xjcUEjABrQJTtbgZiVnLY4fgFDTY7BmCUbxtMUNVUNLBRAEyTbNPyP7tCn483EcbL7JxBcavqTi4VHoQq2RGhGJ\",\"amoun"}
+{"t":"2026-12-03T03:34:00.596Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.137,"fair":0.087,"side":"no","usd":3.41}
+{"t":"2026-12-03T03:34:02.851Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"<70.54","market":0.071,"fair":0.024,"side":"no","usd":6.38}
+{"t":"2026-12-03T03:36:08.625Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.154,"fair":0.195,"side":"yes","usd":0.41}
+{"t":"2026-12-03T03:38:34.113Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.181,"fair":0.222,"side":"yes","usd":0.41}
+{"t":"2026-12-03T03:39:58.180Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.154,"fair":0.198,"side":"yes","usd":0.4}
+{"t":"2026-12-03T03:40:41.307Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.102,"fair":0.061,"side":"no","usd":3.12}
+{"t":"2026-12-03T03:41:24.300Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.73-70.86","market":0.157,"fair":0.09,"side":"no","usd":3.57}
+{"t":"2026-12-03T03:41:26.143Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.185,"fair":0.225,"side":"yes","usd":0.37}
+{"t":"2026-12-03T03:42:29.798Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.54-70.73","market":0.073,"fair":0.032,"side":"no","usd":4.32}
+{"t":"2026-12-03T03:43:33.323Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.21,"fair":0.254,"side":"yes","usd":0.4}
+{"t":"2026-12-03T03:44:45.798Z","type":"error","where":"positions","msg":"failed to get info about account 2omptVDVNmpFVKYedU1j15vmemv1LBnNsffUca4PPMHD: TypeError: fetch failed"}
+{"t":"2026-12-03T03:45:49.107Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.213,"fair":0.264,"side":"yes","usd":0.44}
+{"t":"2026-12-03T03:45:50.950Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.73-70.86","market":0.11,"fair":0.06,"side":"no","usd":3.14}
+{"t":"2026-12-03T03:46:01.243Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.183,"fair":0.141,"side":"no","usd":1.59}
+{"t":"2026-12-03T03:48:06.324Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.153,"fair":0.066,"side":"no","usd":3.99}
+{"t":"2026-12-03T03:48:08.271Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.73-70.86","market":0.075,"fair":0.017,"side":"no","usd":5.43}
+{"t":"2026-12-03T03:48:18.523Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.24,"fair":0.186,"side":"no","usd":1.48}
+{"t":"2026-12-03T03:48:41.141Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.249,"fair":0.296,"side":"yes","usd":0.39}
+{"t":"2026-12-03T03:50:25.692Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.282,"fair":0.325,"side":"yes","usd":0.35}
+{"t":"2026-12-03T03:50:48.233Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.092,"fair":0.036,"side":"no","usd":3.52}
+{"t":"2026-12-03T03:50:50.171Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.202,"fair":0.153,"side":"no","usd":1.39}
+{"t":"2026-12-03T03:52:55.234Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.168,"fair":0.084,"side":"no","usd":2.67}
+{"t":"2026-12-03T03:52:57.461Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.86-70.98","market":0.053,"fair":0.01,"side":"no","usd":4.23}
+{"t":"2026-12-03T03:53:22.652Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.312,"fair":0.364,"side":"yes","usd":0.37}
+{"t":"2026-12-03T03:53:24.524Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.109,"fair":0.16,"side":"yes","usd":0.24}
+{"t":"2026-12-03T03:54:07.714Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.349,"fair":0.398,"side":"yes","usd":0.35}
+{"t":"2026-12-03T03:54:30.327Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.145,"fair":0.231,"side":"yes","usd":0.42}
+{"t":"2026-12-03T03:54:32.141Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.384,"fair":0.424,"side":"yes","usd":0.3}
+{"t":"2026-12-03T03:54:54.632Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.205,"fair":0.311,"side":"yes","usd":0.56}
+{"t":"2026-12-03T03:55:37.708Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.279,"fair":0.375,"side":"yes","usd":0.54}
+{"t":"2026-12-03T03:56:00.211Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.412,"fair":0.478,"side":"yes","usd":0.44}
+{"t":"2026-12-03T03:56:04.862Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.347,"fair":0.291,"side":"no","usd":0.63}
+{"t":"2026-12-03T03:56:27.513Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"71.11-71.24","market":0.458,"fair":0.503,"side":"yes","usd":0.3}
+{"t":"2026-12-03T03:56:50.412Z","type":"mm","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","leg":"70.98-71.11","market":0.307,"fair":0.143,"side":"no","usd":2.13}
+{"t":"2026-12-03T03:59:35.357Z","type":"open","series":"1h","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","endTs":1796274000,"spot":71.14733484,"vol":0.49556681174646094,"edges":[70.71,70.89,71.03,71.15,71.27,71.4,71.58],"legs":["7zLhGBEQeyRzZMAaUwn6r8gg4ZP2xHiqBZF13pSE9nSr","CPXbtBgYRpKBWZ6Fr1N7iBxSAXfDwBZtAf7Rd6r4LRHK","2i4bquoBbLCPde52iW2E4arSmYfQALtRGK1zXRzarbC3","HDFsjNRFbCnr9iPxgCjCkZJgj8yaQAjQuXSC8Y8mHeZ7","6NUk6ZidJDcGG3kQzpkZSi3xRnPoH9mEhNpKhwMqCVw","DF2SKXZXVyTNQBZgke2vDqTRQqvz5TsKob9kk8jYJcpg","9K22tQjB2mrFETsMz5qfR5PQhFuoKK657KKn533Gvj5h","AhPuQaZFjRuDya6cJmnWrVz7fD6ryjE7whKUDm5bP1DU"]}
+{"t":"2026-12-03T04:00:38.767Z","type":"settle","series":"1h","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","endTs":1796270400,"price":71.20338592,"publishTime":1796270421,"bin":5,"label":"71.11-71.24","memoSig":"2HKspy2y43E2gZmTQHCj6Mze7oZAc8vdTtSHRRpwphMSuNRgSYh4BFStttNXc3REm8etUq12obkgN4QXxZyGdPNY"}
+{"t":"2026-12-03T04:01:02.875Z","type":"collect","group":"G19X1Kiq46X3Ti3BmwH3Whd7M5srsMLLYYnp8zRFVSDs","note":"failed to get info about account 8nxC6F92MM8b3TheCEaAgaYwaA1kn7SaSfLXy2kBQr8w: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T04:01:14.497Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"f5a64d4c-9e96-42f4-ae3b-0054f75ac646\" } \r\n"}
+{"t":"2026-12-03T04:02:17.481Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.125,"fair":0.066,"side":"no","usd":6.73}
+{"t":"2026-12-03T04:02:39.911Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.125,"fair":0.078,"side":"no","usd":5.13}
+{"t":"2026-12-03T04:11:15.489Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.092,"fair":0.135,"side":"yes","usd":0.52}
+{"t":"2026-12-03T04:19:29.982Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.125,"fair":0.168,"side":"yes","usd":0.52}
+{"t":"2026-12-03T04:19:52.507Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.084,"fair":0.132,"side":"yes","usd":0.52}
+{"t":"2026-12-03T04:19:54.364Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.122,"fair":0.166,"side":"yes","usd":0.53}
+{"t":"2026-12-03T04:20:37.474Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.117,"fair":0.176,"side":"yes","usd":0.69}
+{"t":"2026-12-03T04:23:44.356Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.158,"fair":0.273,"side":"yes","usd":1.49}
+{"t":"2026-12-03T04:23:46.302Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.153,"fair":0.232,"side":"yes","usd":1}
+{"t":"2026-12-03T04:23:55.956Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.125,"fair":0.055,"side":"no","usd":6.59}
+{"t":"2026-12-03T04:26:00.959Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.155,"fair":0.195,"side":"yes","usd":0.48}
+{"t":"2026-12-03T04:26:23.077Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.238,"fair":0.163,"side":"no","usd":3.6}
+{"t":"2026-12-03T04:27:06.086Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.186,"fair":0.107,"side":"no","usd":4.83}
+{"t":"2026-12-03T04:27:08.134Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.125,"fair":0.169,"side":"yes","usd":0.48}
+{"t":"2026-12-03T04:27:51.142Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.208,"fair":0.153,"side":"no","usd":2.85}
+{"t":"2026-12-03T04:27:52.990Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.076,"fair":0.124,"side":"yes","usd":0.46}
+{"t":"2026-12-03T04:28:03.122Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.13,"fair":0.086,"side":"no","usd":3.45}
+{"t":"2026-12-03T04:28:45.659Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.125,"fair":0.166,"side":"yes","usd":0.44}
+{"t":"2026-12-03T04:28:47.463Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.17,"fair":0.13,"side":"no","usd":2.4}
+{"t":"2026-12-03T04:29:09.991Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.1,"fair":0.056,"side":"no","usd":4.32}
+{"t":"2026-12-03T04:30:13.377Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.11,"fair":0.157,"side":"yes","usd":0.47}
+{"t":"2026-12-03T04:30:36.111Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.142,"fair":0.098,"side":"no","usd":3.06}
+{"t":"2026-12-03T04:33:02.032Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.111,"fair":0.169,"side":"yes","usd":0.57}
+{"t":"2026-12-03T04:33:24.359Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"2KZ9iDva5qdrE7tgLcdsf2Luikhs5kSv6t3czCkpFsyJXbTbUBdgtX65UW6N4pnuxy5xGqyY9ohZ8EHrxAmSaLiY\",\"amoun"}
+{"t":"2026-12-03T04:33:26.198Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.143,"fair":0.096,"side":"no","usd":3.11}
+{"t":"2026-12-03T04:33:27.963Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.152,"fair":0.192,"side":"yes","usd":0.42}
+{"t":"2026-12-03T04:33:50.784Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.069,"fair":0.122,"side":"yes","usd":0.45}
+{"t":"2026-12-03T04:34:33.657Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.18,"fair":0.232,"side":"yes","usd":0.57}
+{"t":"2026-12-03T04:34:35.730Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.106,"fair":0.15,"side":"yes","usd":0.41}
+{"t":"2026-12-03T04:34:45.549Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.11,"fair":0.068,"side":"no","usd":3.45}
+{"t":"2026-12-03T04:35:08.223Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.183,"fair":0.227,"side":"yes","usd":0.48}
+{"t":"2026-12-03T04:35:10.150Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.154,"fair":0.113,"side":"no","usd":2.37}
+{"t":"2026-12-03T04:36:34.523Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.137,"fair":0.187,"side":"yes","usd":0.47}
+{"t":"2026-12-03T04:36:36.363Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.217,"fair":0.265,"side":"yes","usd":0.53}
+{"t":"2026-12-03T04:37:19.460Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.172,"fair":0.253,"side":"yes","usd":0.84}
+{"t":"2026-12-03T04:37:21.634Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.126,"fair":0.068,"side":"no","usd":4.11}
+{"t":"2026-12-03T04:37:31.357Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.27-71.4","market":0.08,"fair":0.029,"side":"no","usd":5.76}
+{"t":"2026-12-03T04:37:53.870Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.25,"fair":0.299,"side":"yes","usd":0.57}
+{"t":"2026-12-03T04:38:16.398Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.229,"fair":0.373,"side":"yes","usd":1.69}
+{"t":"2026-12-03T04:38:18.348Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.156,"fair":0.085,"side":"no","usd":4.12}
+{"t":"2026-12-03T04:38:28.076Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.085,"fair":0.037,"side":"no","usd":4.93}
+{"t":"2026-12-03T04:39:52.266Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.33,"fair":0.214,"side":"no","usd":3.28}
+{"t":"2026-12-03T04:40:14.696Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.249,"fair":0.2,"side":"no","usd":1.66}
+{"t":"2026-12-03T04:41:18.574Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.215,"fair":0.152,"side":"no","usd":2.44}
+{"t":"2026-12-03T04:41:20.530Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.106,"fair":0.167,"side":"yes","usd":0.48}
+{"t":"2026-12-03T04:41:30.658Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.214,"fair":0.258,"side":"yes","usd":0.43}
+{"t":"2026-12-03T04:43:56.558Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.17,"fair":0.12,"side":"no","usd":2.2}
+{"t":"2026-12-03T04:43:58.524Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.051,"fair":0.094,"side":"yes","usd":0.27}
+{"t":"2026-12-03T04:45:02.013Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.285,"fair":0.344,"side":"yes","usd":0.6}
+{"t":"2026-12-03T04:45:03.856Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.135,"fair":0.193,"side":"yes","usd":0.44}
+{"t":"2026-12-03T04:45:47.182Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.175,"fair":0.273,"side":"yes","usd":0.81}
+{"t":"2026-12-03T04:45:49.128Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.149,"fair":0.09,"side":"no","usd":2.8}
+{"t":"2026-12-03T04:45:58.910Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.15-71.27","market":0.081,"fair":0.029,"side":"no","usd":4.63}
+{"t":"2026-12-03T04:46:21.589Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.244,"fair":0.363,"side":"yes","usd":1.13}
+{"t":"2026-12-03T04:46:23.524Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.245,"fair":0.18,"side":"no","usd":1.88}
+{"t":"2026-12-03T04:46:33.205Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.326,"fair":0.381,"side":"yes","usd":0.57}
+{"t":"2026-12-03T04:46:55.985Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.108,"fair":0.061,"side":"no","usd":2.85}
+{"t":"2026-12-03T04:47:18.727Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.327,"fair":0.458,"side":"yes","usd":1.39}
+{"t":"2026-12-03T04:47:20.571Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.2,"fair":0.134,"side":"no","usd":2.26}
+{"t":"2026-12-03T04:47:30.197Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"71.03-71.15","market":0.075,"fair":0.033,"side":"no","usd":3.61}
+{"t":"2026-12-03T04:47:52.725Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.419,"fair":0.747,"side":"yes","usd":4.71}
+{"t":"2026-12-03T04:47:54.661Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.365,"fair":0.212,"side":"no","usd":3.17}
+{"t":"2026-12-03T04:48:04.364Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.154,"fair":0.037,"side":"no","usd":5.94}
+{"t":"2026-12-03T04:48:27.225Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.648,"fair":0.798,"side":"yes","usd":3.13}
+{"t":"2026-12-03T04:48:29.077Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.257,"fair":0.175,"side":"no","usd":2.17}
+{"t":"2026-12-03T04:48:38.995Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.071,"fair":0.024,"side":"no","usd":4.22}
+{"t":"2026-12-03T04:49:01.538Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.753,"fair":0.568,"side":"no","usd":1.64}
+{"t":"2026-12-03T04:49:03.475Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.2,"fair":0.334,"side":"yes","usd":1.05}
+{"t":"2026-12-03T04:49:13.184Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.038,"fair":0.083,"side":"yes","usd":0.22}
+{"t":"2026-12-03T04:49:35.936Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.623,"fair":0.536,"side":"no","usd":0.89}
+{"t":"2026-12-03T04:49:37.993Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.294,"fair":0.356,"side":"yes","usd":0.54}
+{"t":"2026-12-03T04:51:02.362Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.562,"fair":0.506,"side":"no","usd":0.59}
+{"t":"2026-12-03T04:51:04.431Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.338,"fair":0.389,"side":"yes","usd":0.44}
+{"t":"2026-12-03T04:52:08.298Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.523,"fair":0.591,"side":"yes","usd":0.79}
+{"t":"2026-12-03T04:52:31.099Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.57,"fair":0.667,"side":"yes","usd":1.26}
+{"t":"2026-12-03T04:52:33.045Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.374,"fair":0.296,"side":"no","usd":1.14}
+{"t":"2026-12-03T04:53:16.272Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.638,"fair":0.75,"side":"yes","usd":1.67}
+{"t":"2026-12-03T04:53:18.247Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.319,"fair":0.232,"side":"no","usd":1.43}
+{"t":"2026-12-03T04:53:27.986Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.89-71.03","market":0.07,"fair":0.017,"side":"no","usd":3.88}
+{"t":"2026-12-03T04:53:50.474Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.717,"fair":0.854,"side":"yes","usd":2.6}
+{"t":"2026-12-03T04:53:52.460Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.258,"fair":0.14,"side":"no","usd":2.38}
+{"t":"2026-12-03T04:54:15.060Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.813,"fair":0.607,"side":"no","usd":1.2}
+{"t":"2026-12-03T04:54:16.940Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.175,"fair":0.358,"side":"yes","usd":1.03}
+{"t":"2026-12-03T04:55:20.562Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.669,"fair":0.49,"side":"no","usd":1.2}
+{"t":"2026-12-03T04:55:22.470Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.304,"fair":0.465,"side":"yes","usd":1.01}
+{"t":"2026-12-03T04:55:44.864Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.544,"fair":0.681,"side":"yes","usd":1.32}
+{"t":"2026-12-03T04:55:46.769Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.417,"fair":0.307,"side":"no","usd":1.13}
+{"t":"2026-12-03T04:56:09.210Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.64,"fair":0.69,"side":"yes","usd":0.53}
+{"t":"2026-12-03T04:56:31.898Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.339,"fair":0.137,"side":"no","usd":2.58}
+{"t":"2026-12-03T04:56:33.946Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.675,"fair":0.862,"side":"yes","usd":2.45}
+{"t":"2026-12-03T04:56:56.585Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"70.71-70.89","market":0.198,"fair":0.09,"side":"no","usd":2.01}
+{"t":"2026-12-03T04:56:58.576Z","type":"mm","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","leg":"<70.71","market":0.806,"fair":0.91,"side":"yes","usd":1.95}
+{"t":"2026-12-03T04:59:22.659Z","type":"open","series":"1h","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","endTs":1796277600,"spot":70.51286047,"vol":0.5036423442610735,"edges":[70.07,70.26,70.39,70.51,70.63,70.77,70.95],"legs":["6kFi7FSumipc4VnWDFskJbGCntZ9BZHXaYRvHJLC1yno","DGqm33CNP2dbscBnCft9bK8b7skhKVC5P1KLFdEs3F5t","BeWgoRhvCxXdgJfXt5Ag1cgn26gsfLZvUJG4HLPm8gT8","fKLVZVD4GhWwyG4UeWWbgohPcZi2DULYbPFhRfTUDpZ","CKS7njZmJhYKcXbrCNGNsXzzm5WRpFEHqFWHNvk4e9Zo","8nxBE5KemP9d5VjT5W7ZHswgAe4xjGAfsSaViaZNgSrj","AnmrkVfLVmJKkNLd7vMWkLXg6RdSjdeAHoZZxkqrse1A","C9ZuaY8y4aRepVJpzGpdLBhvUUgg32bBHf3xkUvFQaQT"]}
+{"t":"2026-12-03T05:00:47.184Z","type":"settle","series":"1h","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","endTs":1796274000,"price":70.51356153,"publishTime":1796274031,"bin":0,"label":"<70.71","memoSig":"4gVRMQi6MHcdyaC7ahTaQmz9fVQySQ7GnmQ1vJiBEtudwRDcunb8Py9NMzup2WKDjGwweRri3QAqN1LZyfkF8MkU"}
+{"t":"2026-12-03T05:01:11.619Z","type":"collect","group":"HDUtkdXxbsHHAAYiHYmNrRTfyc7i3qPZmJrDM4FnKdZA","note":"failed to get info about account g2q4gpZzKAWZ7qsXLmEYDLQrRx8t1bkNc8oShKeNdC2: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"c"}
+{"t":"2026-12-03T05:01:23.196Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"33c4be74-3249-4606-827d-f547a8280c93\" } \r\n"}
+{"t":"2026-12-03T05:02:47.096Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.125,"fair":0.166,"side":"yes","usd":0.59}
+{"t":"2026-12-03T05:03:31.025Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.125,"fair":0.171,"side":"yes","usd":0.66}
+{"t":"2026-12-03T05:03:32.863Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.154,"fair":0.194,"side":"yes","usd":0.61}
+{"t":"2026-12-03T05:03:55.134Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.043,"fair":0.092,"side":"yes","usd":0.48}
+{"t":"2026-12-03T05:03:57.745Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.069,"fair":0.111,"side":"yes","usd":0.44}
+{"t":"2026-12-03T05:04:07.637Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.182,"fair":0.289,"side":"yes","usd":1.8}
+{"t":"2026-12-03T05:04:29.945Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.63-70.77","market":0.125,"fair":0.084,"side":"no","usd":4.34}
+{"t":"2026-12-03T05:04:52.501Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.157,"fair":0.2,"side":"yes","usd":0.64}
+{"t":"2026-12-03T05:04:54.424Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.257,"fair":0.298,"side":"yes","usd":0.74}
+{"t":"2026-12-03T05:07:00.066Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.285,"fair":0.203,"side":"no","usd":4.19}
+{"t":"2026-12-03T05:07:43.537Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.228,"fair":0.127,"side":"no","usd":6.54}
+{"t":"2026-12-03T05:07:45.423Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.187,"fair":0.147,"side":"no","usd":2.85}
+{"t":"2026-12-03T05:08:08.171Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.157,"fair":0.089,"side":"no","usd":6.06}
+{"t":"2026-12-03T05:08:10.091Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.63-70.77","market":0.096,"fair":0.143,"side":"yes","usd":0.59}
+{"t":"2026-12-03T05:09:13.762Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.159,"fair":0.106,"side":"no","usd":4.41}
+{"t":"2026-12-03T05:09:36.596Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.109,"fair":0.069,"side":"no","usd":4.68}
+{"t":"2026-12-03T05:11:21.344Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.081,"fair":0.141,"side":"yes","usd":0.72}
+{"t":"2026-12-03T05:12:04.659Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.122,"fair":0.17,"side":"yes","usd":0.64}
+{"t":"2026-12-03T05:12:27.188Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.123,"fair":0.167,"side":"yes","usd":0.58}
+{"t":"2026-12-03T05:14:11.529Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.154,"fair":0.232,"side":"yes","usd":1.1}
+{"t":"2026-12-03T05:14:13.489Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.156,"fair":0.206,"side":"yes","usd":0.69}
+{"t":"2026-12-03T05:14:23.116Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.63-70.77","market":0.129,"fair":0.085,"side":"no","usd":4.16}
+{"t":"2026-12-03T05:14:45.848Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.209,"fair":0.286,"side":"yes","usd":1.21}
+{"t":"2026-12-03T05:15:08.643Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.263,"fair":0.376,"side":"yes","usd":1.98}
+{"t":"2026-12-03T05:15:10.527Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.51-70.63","market":0.125,"fair":0.07,"side":"no","usd":5.47}
+{"t":"2026-12-03T05:15:20.255Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.63-70.77","market":0.098,"fair":0.047,"side":"no","usd":6.42}
+{"t":"2026-12-03T05:15:42.782Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.342,"fair":0.388,"side":"yes","usd":0.88}
+{"t":"2026-12-03T05:16:26.099Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.191,"fair":0.231,"side":"yes","usd":0.59}
+{"t":"2026-12-03T05:16:48.627Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.374,"fair":0.476,"side":"yes","usd":2.13}
+{"t":"2026-12-03T05:16:50.424Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.39-70.51","market":0.125,"fair":0.079,"side":"no","usd":4.36}
+{"t":"2026-12-03T05:17:13.101Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.445,"fair":0.533,"side":"yes","usd":2.06}
+{"t":"2026-12-03T05:17:15.023Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.51-70.63","market":0.087,"fair":0.039,"side":"no","usd":6.64}
+{"t":"2026-12-03T05:17:24.979Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.63-70.77","market":0.062,"fair":0.022,"side":"no","usd":7.83}
+{"t":"2026-12-03T05:17:47.610Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.078,"fair":0.123,"side":"yes","usd":0.48}
+{"t":"2026-12-03T05:17:49.966Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.507,"fair":0.596,"side":"yes","usd":2.39}
+{"t":"2026-12-03T05:18:12.697Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.57,"fair":0.655,"side":"yes","usd":2.6}
+{"t":"2026-12-03T05:18:14.930Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.39-70.51","market":0.093,"fair":0.042,"side":"no","usd":6.56}
+{"t":"2026-12-03T05:18:24.881Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.26-70.39","market":0.125,"fair":0.079,"side":"no","usd":4.27}
+{"t":"2026-12-03T05:18:47.409Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.098,"fair":0.14,"side":"yes","usd":0.46}
+{"t":"2026-12-03T05:18:49.764Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.629,"fair":0.737,"side":"yes","usd":3.82}
+{"t":"2026-12-03T05:18:59.800Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.219,"fair":0.156,"side":"no","usd":3.57}
+{"t":"2026-12-03T05:19:22.226Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.705,"fair":0.769,"side":"yes","usd":2.7}
+{"t":"2026-12-03T05:19:24.468Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.51-70.63","market":0.053,"fair":0.01,"side":"no","usd":10.05}
+{"t":"2026-12-03T05:19:34.086Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.26-70.39","market":0.093,"fair":0.05,"side":"no","usd":5.25}
+{"t":"2026-12-03T05:19:56.669Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.749,"fair":0.797,"side":"yes","usd":2.3}
+{"t":"2026-12-03T05:19:58.577Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.175,"fair":0.129,"side":"no","usd":3.07}
+{"t":"2026-12-03T05:20:21.064Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.783,"fair":0.689,"side":"no","usd":1.41}
+{"t":"2026-12-03T05:21:04.114Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.717,"fair":0.662,"side":"no","usd":0.9}
+{"t":"2026-12-03T05:21:05.957Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.143,"fair":0.189,"side":"yes","usd":0.58}
+{"t":"2026-12-03T05:21:28.651Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.109,"fair":0.174,"side":"yes","usd":0.76}
+{"t":"2026-12-03T05:21:30.841Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.679,"fair":0.929,"side":"yes","usd":12.16}
+{"t":"2026-12-03T05:21:40.774Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.175,"fair":0.053,"side":"no","usd":9.51}
+{"t":"2026-12-03T05:22:03.368Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.93-69.51","market":0.1,"fair":0.141,"side":"yes","usd":0.45}
+{"t":"2026-12-03T05:22:08.595Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.854,"fair":0.948,"side":"yes","usd":8.32}
+{"t":"2026-12-03T05:22:14.865Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.26-70.39","market":0.063,"fair":0.01,"side":"no","usd":10.57}
+{"t":"2026-12-03T05:22:37.219Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"71.44-72.04","market":0.1,"fair":0.059,"side":"no","usd":4.63}
+{"t":"2026-12-03T05:22:39.347Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.07-70.26","market":0.09,"fair":0.03,"side":"no","usd":7.95}
+{"t":"2026-12-03T05:22:48.861Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"70.39-70.51","market":0.057,"fair":0.01,"side":"no","usd":10.07}
+{"t":"2026-12-03T05:23:32.084Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.155,"fair":0.207,"side":"yes","usd":0.66}
+{"t":"2026-12-03T05:23:34.030Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.127,"fair":0.169,"side":"yes","usd":0.49}
+{"t":"2026-12-03T05:23:44.016Z","type":"mm","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","leg":"<70.07","market":0.92,"fair":0.97,"side":"yes","usd":7.1}
+{"t":"2026-12-03T05:25:49.710Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.191,"fair":0.241,"side":"yes","usd":0.69}
+{"t":"2026-12-03T05:25:51.560Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70.94-71.44","market":0.1,"fair":0.059,"side":"no","usd":4.52}
+{"t":"2026-12-03T05:30:00.593Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.226,"fair":0.319,"side":"yes","usd":1.4}
+{"t":"2026-12-03T05:30:02.845Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"71.44-72.04","market":0.071,"fair":0.031,"side":"no","usd":6.39}
+{"t":"2026-12-03T05:30:25.579Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.291,"fair":0.38,"side":"yes","usd":1.5}
+{"t":"2026-12-03T05:30:27.626Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70.47-70.94","market":0.1,"fair":0.05,"side":"no","usd":5.82}
+{"t":"2026-12-03T05:30:29.777Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.156,"fair":0.198,"side":"yes","usd":0.53}
+{"t":"2026-12-03T05:30:38.460Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"fd777a67-316a-4e09-8cf3-dd2be36c1dd4\" } \r\n"}
+{"t":"2026-12-03T05:31:41.101Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.353,"fair":0.294,"side":"no","usd":2.05}
+{"t":"2026-12-03T05:32:03.600Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.312,"fair":0.259,"side":"no","usd":2.05}
+{"t":"2026-12-03T05:33:48.538Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.275,"fair":0.317,"side":"yes","usd":0.67}
+{"t":"2026-12-03T05:34:32.892Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"4xcL2cdoGvMhAaY4nruh1isLopvhDUaNipYFqp8GqR76K3VyBXZvHG2m8gmWXfXng8Uebm4czNbqnHGhGPHpxurS\",\"amoun"}
+{"t":"2026-12-03T05:35:56.685Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.304,"fair":0.357,"side":"yes","usd":0.89}
+{"t":"2026-12-03T05:41:07.631Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.341,"fair":0.386,"side":"yes","usd":0.81}
+{"t":"2026-12-03T05:41:50.742Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.373,"fair":0.417,"side":"yes","usd":0.84}
+{"t":"2026-12-03T05:41:52.688Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70.94-71.44","market":0.072,"fair":0.029,"side":"no","usd":6.77}
+{"t":"2026-12-03T05:43:57.925Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70-70.47","market":0.1,"fair":0.06,"side":"no","usd":4.43}
+{"t":"2026-12-03T05:50:10.346Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.403,"fair":0.452,"side":"yes","usd":0.98}
+{"t":"2026-12-03T05:50:32.872Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.437,"fair":0.48,"side":"yes","usd":0.9}
+{"t":"2026-12-03T05:51:15.984Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.467,"fair":0.53,"side":"yes","usd":1.44}
+{"t":"2026-12-03T05:57:07.333Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.511,"fair":0.572,"side":"yes","usd":1.52}
+{"t":"2026-12-03T05:57:09.585Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70.47-70.94","market":0.065,"fair":0.023,"side":"no","usd":7.34}
+{"t":"2026-12-03T05:57:11.803Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"69.51-70","market":0.1,"fair":0.059,"side":"no","usd":4.47}
+{"t":"2026-12-03T05:59:35.638Z","type":"open","series":"1h","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","endTs":1796281200,"spot":67.77798517000001,"vol":0.5885127294382123,"edges":[67.29,67.49,67.64,67.78,67.91,68.07,68.27],"legs":["6XrZoYCxAvPzAWb1V5XqfuLFWsxVS5Bp82UCAs2eWBHj","3eq1t3TvrH5J6rKDZspjV45o6fdiiZRoXEg6qRQzouoc","E4mrFVvzn77uWHKfoW3VVj6mqY8zYDdMjiL8dJuq1cEc","7qoq9yuHpP5st1bA4h6du2Lm9ncY6aiSy8r5sJVrxARs","AMpwe5269Shb96Gok3HXhzKHnoCTYUXLxsFFfpxKAttw","33R2CfkQxs9jY6zBHyuVPK7tZTzc6yhEYXk3eoZc424t","HT77PEoXHDxr7GhDTfWNxwhX8HF48cgLyrzn4WuJybQ9","6Morq3hy5hgDjFAcJYk61oFq7tY2Locyb8WVVTG9Ygz"]}
+{"t":"2026-12-03T06:00:17.900Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.554,"fair":0.598,"side":"yes","usd":1.2}
+{"t":"2026-12-03T06:00:40.940Z","type":"settle","series":"1h","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","endTs":1796277600,"price":67.78639292,"publishTime":1796277632,"bin":0,"label":"<70.07","memoSig":"5fauCQDSopLgYQCqy1iHe78zb8QqxNi8EKLemPPP885MgUCGVFQYghiFSChfj9iNY7v3yFyJ6njZ6CrS5asicqD7"}
+{"t":"2026-12-03T06:01:09.706Z","type":"collect","group":"ESCM6M7zNBtiACpph8QAexzs7ncc5n4iJECLceXgsL3v","note":"failed to get info about account AAgan1f4DAmJx8NjLYpWJSLLaUTfnsDg7e7BKjbnhnjf: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T06:03:34.509Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.125,"fair":0.074,"side":"no","usd":5.67}
+{"t":"2026-12-03T06:03:57.130Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.585,"fair":0.544,"side":"no","usd":0.84}
+{"t":"2026-12-03T06:03:59.142Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.125,"fair":0.073,"side":"no","usd":5.82}
+{"t":"2026-12-03T06:04:08.916Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.089,"fair":0.049,"side":"no","usd":6}
+{"t":"2026-12-03T06:04:31.766Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.125,"fair":0.076,"side":"no","usd":5.35}
+{"t":"2026-12-03T06:07:18.767Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.556,"fair":0.599,"side":"yes","usd":1.16}
+{"t":"2026-12-03T06:07:21.017Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.061,"fair":0.121,"side":"yes","usd":0.71}
+{"t":"2026-12-03T06:07:30.646Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.088,"fair":0.132,"side":"yes","usd":0.55}
+{"t":"2026-12-03T06:07:53.378Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.586,"fair":0.641,"side":"yes","usd":1.6}
+{"t":"2026-12-03T06:07:55.329Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"70-70.47","market":0.072,"fair":0.028,"side":"no","usd":6.89}
+{"t":"2026-12-03T06:07:57.472Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.93-69.51","market":0.128,"fair":0.085,"side":"no","usd":3.76}
+{"t":"2026-12-03T06:08:06.156Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"8999a2e0-8fc9-4673-84d3-6245822055ea\" } \r\n"}
+{"t":"2026-12-03T06:08:28.092Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.103,"fair":0.258,"side":"yes","usd":2.19}
+{"t":"2026-12-03T06:08:30.047Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.119,"fair":0.186,"side":"yes","usd":0.92}
+{"t":"2026-12-03T06:08:39.971Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.091,"fair":0.151,"side":"yes","usd":0.77}
+{"t":"2026-12-03T06:09:02.704Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.211,"fair":0.275,"side":"yes","usd":1.05}
+{"t":"2026-12-03T06:09:04.869Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.125,"fair":0.08,"side":"no","usd":4.63}
+{"t":"2026-12-03T06:09:47.994Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.624,"fair":0.669,"side":"yes","usd":1.41}
+{"t":"2026-12-03T06:09:50.023Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.256,"fair":0.319,"side":"yes","usd":1.12}
+{"t":"2026-12-03T06:09:59.781Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.125,"fair":0.084,"side":"no","usd":4.16}
+{"t":"2026-12-03T06:10:22.458Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.655,"fair":0.709,"side":"yes","usd":1.85}
+{"t":"2026-12-03T06:10:24.829Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.3,"fair":0.489,"side":"yes","usd":3.94}
+{"t":"2026-12-03T06:10:34.824Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.094,"fair":0.034,"side":"no","usd":8.71}
+{"t":"2026-12-03T06:10:57.393Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.185,"fair":0.136,"side":"no","usd":3.04}
+{"t":"2026-12-03T06:10:59.477Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.693,"fair":0.74,"side":"yes","usd":1.8}
+{"t":"2026-12-03T06:11:01.489Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"69.51-70","market":0.071,"fair":0.03,"side":"no","usd":6.35}
+{"t":"2026-12-03T06:11:10.121Z","type":"error","where":"mm","msg":"429 :  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429, \"message\":\"Connection rate limits exceeded\"}, \"id\": \"948b51ff-7bbe-42ce-a5c3-0eeaf935391e\" } \r\n"}
+{"t":"2026-12-03T06:11:31.902Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.433,"fair":0.537,"side":"yes","usd":2.58}
+{"t":"2026-12-03T06:11:34.155Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.096,"fair":0.041,"side":"no","usd":7.53}
+{"t":"2026-12-03T06:11:44.093Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.125,"fair":0.072,"side":"no","usd":5.49}
+{"t":"2026-12-03T06:12:06.758Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.726,"fair":0.684,"side":"no","usd":0.66}
+{"t":"2026-12-03T06:12:09.075Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.505,"fair":0.376,"side":"no","usd":3.69}
+{"t":"2026-12-03T06:12:19.211Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.166,"fair":0.208,"side":"yes","usd":0.61}
+{"t":"2026-12-03T06:13:23.573Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.415,"fair":0.465,"side":"yes","usd":1.14}
+{"t":"2026-12-03T06:14:06.528Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.45,"fair":0.332,"side":"no","usd":3.69}
+{"t":"2026-12-03T06:15:10.899Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.367,"fair":0.546,"side":"yes","usd":3.98}
+{"t":"2026-12-03T06:15:33.567Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.492,"fair":0.587,"side":"yes","usd":2.53}
+{"t":"2026-12-03T06:17:19.143Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.559,"fair":0.612,"side":"yes","usd":1.56}
+{"t":"2026-12-03T06:17:41.821Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.696,"fair":0.749,"side":"yes","usd":2.06}
+{"t":"2026-12-03T06:17:44.027Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.596,"fair":0.686,"side":"yes","usd":2.93}
+{"t":"2026-12-03T06:17:53.989Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.133,"fair":0.076,"side":"no","usd":5.17}
+{"t":"2026-12-03T06:18:16.489Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.93-69.51","market":0.098,"fair":0.057,"side":"no","usd":4.59}
+{"t":"2026-12-03T06:18:18.434Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.659,"fair":0.721,"side":"yes","usd":2.31}
+{"t":"2026-12-03T06:18:28.675Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.088,"fair":0.033,"side":"no","usd":7.67}
+{"t":"2026-12-03T06:18:51.319Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.703,"fair":0.634,"side":"no","usd":1.2}
+{"t":"2026-12-03T06:19:13.935Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.654,"fair":0.504,"side":"no","usd":3.01}
+{"t":"2026-12-03T06:19:36.463Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.549,"fair":0.504,"side":"no","usd":1.02}
+{"t":"2026-12-03T06:19:58.878Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.517,"fair":0.58,"side":"yes","usd":1.63}
+{"t":"2026-12-03T06:20:21.520Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.561,"fair":0.477,"side":"no","usd":1.9}
+{"t":"2026-12-03T06:20:43.945Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.733,"fair":0.641,"side":"no","usd":1.47}
+{"t":"2026-12-03T06:20:46.289Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.502,"fair":0.191,"side":"no","usd":9.48}
+{"t":"2026-12-03T06:20:56.336Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.049,"fair":0.151,"side":"yes","usd":1.06}
+{"t":"2026-12-03T06:21:18.762Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.669,"fair":0.612,"side":"no","usd":1}
+{"t":"2026-12-03T06:21:20.809Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.284,"fair":0.11,"side":"no","usd":8.69}
+{"t":"2026-12-03T06:21:30.538Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.058,"fair":0.139,"side":"yes","usd":0.84}
+{"t":"2026-12-03T06:21:53.066Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.629,"fair":0.537,"side":"no","usd":1.77}
+{"t":"2026-12-03T06:21:55.197Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.151,"fair":0.191,"side":"yes","usd":0.49}
+{"t":"2026-12-03T06:22:05.047Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.195,"fair":0.049,"side":"no","usd":10.71}
+{"t":"2026-12-03T06:22:27.469Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.163,"fair":0.029,"side":"no","usd":11.77}
+{"t":"2026-12-03T06:22:29.417Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.052,"fair":0.184,"side":"yes","usd":1.39}
+{"t":"2026-12-03T06:22:51.927Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.564,"fair":0.52,"side":"no","usd":0.93}
+{"t":"2026-12-03T06:22:53.891Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.93-69.51","market":0.069,"fair":0.112,"side":"yes","usd":0.43}
+{"t":"2026-12-03T06:23:03.926Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.092,"fair":0.033,"side":"no","usd":7.55}
+{"t":"2026-12-03T06:23:26.659Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"<67.29","market":0.069,"fair":0.01,"side":"no","usd":10.77}
+{"t":"2026-12-03T06:23:28.538Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.093,"fair":0.048,"side":"no","usd":5.34}
+{"t":"2026-12-03T06:24:11.778Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.533,"fair":0.466,"side":"no","usd":1.52}
+{"t":"2026-12-03T06:24:13.661Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.121,"fair":0.041,"side":"no","usd":8.1}
+{"t":"2026-12-03T06:24:23.288Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.115,"fair":0.069,"side":"no","usd":4.29}
+{"t":"2026-12-03T06:26:49.414Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.144,"fair":0.187,"side":"yes","usd":0.49}
+{"t":"2026-12-03T06:27:53.006Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.29-67.49","market":0.051,"fair":0.01,"side":"no","usd":8.82}
+{"t":"2026-12-03T06:28:15.741Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.174,"fair":0.122,"side":"no","usd":3.14}
+{"t":"2026-12-03T06:28:17.786Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.062,"fair":0.012,"side":"no","usd":9.1}
+{"t":"2026-12-03T06:28:40.257Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.486,"fair":0.433,"side":"no","usd":1.31}
+{"t":"2026-12-03T06:28:42.228Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"69.51-70","market":0.043,"fair":0.085,"side":"yes","usd":0.39}
+{"t":"2026-12-03T06:28:52.139Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.138,"fair":0.088,"side":"no","usd":3.74}
+{"t":"2026-12-03T06:29:15.844Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.065,"fair":0.02,"side":"no","usd":7.18}
+{"t":"2026-12-03T06:29:17.895Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.083,"fair":0.043,"side":"no","usd":4.79}
+{"t":"2026-12-03T06:32:25.698Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.103,"fair":0.174,"side":"yes","usd":0.69}
+{"t":"2026-12-03T06:34:31.139Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.153,"fair":0.096,"side":"no","usd":3.51}
+{"t":"2026-12-03T06:35:34.427Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"4M6uHsXqzF1Su86oUs5UjJzQ3BGHztLeXeKDqhpX4ZsgCtMb7PUsw283HdBf6X5BtyurZqdQh6SXw67CH3o6uAqz\",\"amoun"}
+{"t":"2026-12-03T06:41:05.558Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.113,"fair":0.191,"side":"yes","usd":0.65}
+{"t":"2026-12-03T06:41:28.301Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.449,"fair":0.499,"side":"yes","usd":1.07}
+{"t":"2026-12-03T06:41:30.368Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.168,"fair":0.215,"side":"yes","usd":0.43}
+{"t":"2026-12-03T06:41:40.375Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.055,"fair":0.1,"side":"yes","usd":0.31}
+{"t":"2026-12-03T06:42:45.366Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.484,"fair":0.533,"side":"yes","usd":1.12}
+{"t":"2026-12-03T06:42:47.763Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.087,"fair":0.171,"side":"yes","usd":0.63}
+{"t":"2026-12-03T06:42:57.696Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.201,"fair":0.271,"side":"yes","usd":0.66}
+{"t":"2026-12-03T06:43:20.932Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.034,"fair":0.075,"side":"yes","usd":0.25}
+{"t":"2026-12-03T06:43:43.664Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.063,"fair":0.125,"side":"yes","usd":0.41}
+{"t":"2026-12-03T06:43:45.508Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.146,"fair":0.195,"side":"yes","usd":0.4}
+{"t":"2026-12-03T06:44:08.650Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.518,"fair":0.561,"side":"yes","usd":1.06}
+{"t":"2026-12-03T06:44:10.597Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.106,"fair":0.17,"side":"yes","usd":0.47}
+{"t":"2026-12-03T06:44:20.210Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.49-67.64","market":0.027,"fair":0.084,"side":"yes","usd":0.33}
+{"t":"2026-12-03T06:44:42.750Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.78-67.91","market":0.18,"fair":0.233,"side":"yes","usd":0.45}
+{"t":"2026-12-03T06:45:25.965Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.151,"fair":0.2,"side":"yes","usd":0.38}
+{"t":"2026-12-03T06:46:29.759Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.64-67.78","market":0.185,"fair":0.091,"side":"no","usd":3.8}
+{"t":"2026-12-03T06:46:31.704Z","type":"mm","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","leg":"67.91-68.07","market":0.25,"fair":0.304,"side":"yes","usd":0.49}
+{"t":"2026-12-03T17:30:39.128Z","type":"faucet","status":200,"body":"{\"ok\":true,\"signature\":\"522EXe3Fq9CN4BBpCNUbRjwsboN8rysejZDRmvSnQhZNQVHKfLvCU37JdAGVdGf5yVYEWh9vPchGzFwHT1z7gXWk\",\"amoun"}
+{"t":"2026-12-03T17:30:41.292Z","type":"settle","series":"1h","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","endTs":1796281200,"price":68.05739237,"publishTime":1796319024,"bin":5,"label":"67.91-68.07","memoSig":"7rk1Z8wK1Md3vK1umEYG6s1SXxDLXpH6svPzJ5xg4vPQ9HEUBHDYgWwHSvEb22HADteTz8WmuA3vuMAkdoEKVYw"}
+{"t":"2026-12-03T17:31:05.518Z","type":"collect","group":"6NDkUZSQcYDmvZKtaEV3M6HPjWytq8w7XziUP7TqVcs9","note":"failed to get info about account 3TdHmXy8K9KDboZ2sjevCEPLcngZuquH4P4Yd5wNeJA8: Error: 429 :  {\"jsonrpc\":\"2.0\",\"error\":{\""}
+{"t":"2026-12-03T17:31:19.481Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"68.14-68.93","market":0.179,"fair":0.306,"side":"yes","usd":1.06}
+{"t":"2026-12-03T17:31:21.983Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.548,"fair":0.485,"side":"no","usd":0.85}
+{"t":"2026-12-03T17:31:43.181Z","type":"open","series":"1h","group":"GUpWhdHXLD6HagY6vJ6GyoHbgTP3cq5fM6sZSicyYcBc","endTs":1796320800,"spot":68.17548799000001,"vol":1.1875112812381379,"edges":[67.49,67.77,67.99,68.18,68.37,68.58,68.87],"legs":["A9GMEvgiPUVH5pha1AoXPiU2c27wXXs4qaBzgmn1BZ2m","BNAZLBBq6FQx22Lg8PUFzA63WY1My5jvHvFM1by4Cesu","AMoi4Bai8emBKUciTMV34fNPVeQnRyLhjUdHK4eSSFmU","CFpGq5cEMQnwhobaLqGMARbNLRc3bbfvuf7iQk8xB5PA","9nnNChcgAa5G7EQwx5pNVYPeBkkHvXVLsUgg7PT5misb","AiUj6gs4bdC4vE9eBQbNJzRQesH8xrQcvams1xGPpZbf","6VodU8T3hrQRj17QQgrsAaag4HdsJCsfSj7tKM48m8jy","925cTBVkb5Dyb5ZQmBLF7BKCRdzhLWjNWzKxrw6uyLNY"]}
+{"t":"2026-12-03T17:32:45.656Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"<68.14","market":0.504,"fair":0.585,"side":"yes","usd":1.21}
+{"t":"2026-12-03T17:32:47.632Z","type":"mm","group":"3SNHcYsVy7FLcSuWy5g7Wvapbw4KwL5e8Yb1QafDLgWb","leg":"69.51-70","market":0.072,"fair":0.032,"side":"no","usd":3.66}
+{"t":"2026-12-03T17:32:59.324Z","type":"mm","group":"GUpWhdHXLD6HagY6vJ6GyoHbgTP3cq5fM6sZSicyYcBc","leg":"<67.49","market":0.125,"fair":0.218,"side":"yes","usd":1.4}
+{"t":"2026-12-03T17:33:30.648Z","type":"faucet","status":429,"body":"{\"error\":\"This wallet already used the faucet — try again in 58 min\"}"}
