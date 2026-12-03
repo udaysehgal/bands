@@ -1,0 +1,7 @@
+.ledger
+keys
+data
+programs/*/target
+.next
+node_modules
+.env*

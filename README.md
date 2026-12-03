@@ -8,7 +8,7 @@ the next close into 8–10 price ranges. You pick any run of adjacent ranges, an
 buys equal shares in each one, so the band pays the same wherever inside it the price lands.
 Narrow band, big multiple; wide band, likely win.
 
-Live on devnet. Built for the Solana *Perps & Prediction Markets* hackathon.
+Live on devnet: https://bands-topaz.vercel.app . Built for the Solana *Perps & Prediction Markets* hackathon.
 
 ## What's new here
 
