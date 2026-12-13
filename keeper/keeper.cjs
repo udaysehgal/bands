@@ -118,7 +118,10 @@ async function openMarket(series) {
 
 // Bin index for a settlement price given leg labels.
 function winningLeg(labels, price) {
-  const edges = labels.slice(1).map((l) => +l.split("-")[0]);
+  // Lower edge of each leg after the first: "a-b" -> a, ">a" -> a. (Before Dec 13 the top leg
+  // ">a" parsed as NaN, so a close above the top edge settled one range low; see /scorecard.)
+  const edges = labels.slice(1).map((l) => (l.startsWith(">") ? +l.slice(1) : +l.split("-")[0]));
+  if (edges.some((e) => !Number.isFinite(e))) throw new Error(`Unreadable leg labels: ${labels.join(", ")}`);
   let i = 0;
   while (i < edges.length && price >= edges[i]) i++;
   return i;

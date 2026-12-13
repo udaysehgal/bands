@@ -74,6 +74,8 @@ Open `/range-check` to choose a SOL closing range, compare its historical hit ra
 
 **Built during Long Tail.** The Range Check page, data endpoint, and calculations are the new feature. Bands' market, keeper, and trading interface predate this feature.
 
+**Scorecard.** `/scorecard` checks every settled Bands market against CoinGecko. It audits each settlement against CoinGecko's SOL/USD price at the close. It scores two forecasts on the real outcomes with Brier scores: the market's opening odds and Range Check's historical frequencies. It also runs a fee-aware paper strategy. `npx tsx scripts/scorecard.ts` rebuilds `public/scorecard.json` from devnet group accounts and CoinGecko's `/coins/solana/market_chart/range`. One call covers the history and one call per market covers the price at its close.
+
 - [Historical frequency and break-even comparison](docs/range-check-benchmark.png)
 - [On-chain settlement result](docs/range-check-settlement.png)
 

@@ -131,3 +131,21 @@ a { color: var(--mark); text-underline-offset: 3px; }
 .lev-opt.on { background: var(--ink-3); color: var(--text); }
 .lev-opt:disabled { opacity: 0.35; cursor: not-allowed; }
 .lev-note { margin: 0; }
+
+/* Scorecard */
+.scorecard header a { margin-right: .3rem; }
+.score-findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.score-findings article { padding: 1.3rem; }
+.score-findings h2 { margin: 0; font-size: 1rem; color: var(--muted); }
+.score-findings .big { font-size: 2rem; font-weight: 700; margin: .3rem 0 .5rem; line-height: 1.1; }
+.score-findings p { margin: 0; line-height: 1.5; }
+.score-table-title { margin: 2.2rem 0 .6rem; }
+.score-scroll { overflow-x: auto; }
+.score-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .92rem; }
+.score-table th, .score-table td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+.score-table th { color: var(--muted); font-weight: 600; }
+.score-table td.agree { color: #7fd4a0; }
+.score-table td.disagree { color: #f2b36b; }
+.scorecard footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
+.score-findings .bug { margin-top: .8rem; padding: .8rem; border-radius: .6rem; background: rgba(242,179,107,.12); border: 1px solid rgba(242,179,107,.4); }
+.score-table em.disagree { color: #f2b36b; font-style: normal; display: block; font-size: .85em; }
