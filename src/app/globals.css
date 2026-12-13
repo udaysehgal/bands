@@ -109,6 +109,19 @@ a { color: var(--mark); text-underline-offset: 3px; }
 
 .wallet-adapter-button { font-family: var(--font-body) !important; height: 40px !important; border-radius: 8px !important; font-size: 14px !important; background: var(--ink-3) !important; }
 .ticket .wallet-adapter-button { width: 100%; justify-content: center; background: var(--mark) !important; color: var(--mark-ink) !important; height: 48px !important; }
+.range-check { max-width: 960px; margin: 0 auto; padding: 3rem 1.25rem; }
+.range-check header { margin-bottom: 1.5rem; }
+.range-check header h1 { margin: .4rem 0; font-size: clamp(3rem, 8vw, 5rem); }
+.range-check article { padding: 1.5rem; border-radius: 1rem; background: var(--ink-2); }
+.range-check label { display: grid; gap: .4rem; margin-top: 1rem; }
+.range-check input, .range-check select { width: 100%; padding: .65rem; border-radius: .4rem; border: 1px solid var(--muted); }
+.range-check select { margin-top: .4rem; color: #161a26; background: #f4f5f8; }
+.range-context, .range-fields, .range-metrics, .range-check footer { display: flex; flex-wrap: wrap; gap: 1rem; }
+.range-fields > *, .range-metrics > * { flex: 1 1 12rem; }
+.range-metrics { margin: 1.5rem 0; }
+.range-metrics > div { padding: .85rem; border: 1px solid var(--muted); border-radius: .55rem; }
+.range-metrics dd { margin: .2rem 0; font-size: 1.6rem; font-weight: bold; }
+.range-check footer { margin-top: 1rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 

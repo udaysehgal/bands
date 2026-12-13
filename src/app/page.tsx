@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAnchorWallet, useConnection, useWallet } from "@solana/wallet-adapter-react";
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
@@ -210,6 +211,7 @@ export default function Home() {
           <span>Bands</span>
         </div>
         <div className="top-right">
+          <Link href="/range-check">Range Check</Link>
           {publicKey && (
             <button className="ghost" onClick={faucet} disabled={busy === "faucet"}>
               {balance == null ? "Get test USDC" : `${usd(balance, 0)} test USDC, top up`}

@@ -47,3 +47,4 @@ keys/
 data/*.log
 data/manual-settle.json
 programs/*/target
+!.env.example

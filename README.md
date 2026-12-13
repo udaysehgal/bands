@@ -64,6 +64,19 @@ scripts/e2e-*.ts          devnet end-to-end: buy, claim, leveraged open/close
 LEVERAGE.md               leverage design notes
 ```
 
+## Long Tail feature · Range Check
+
+Open `/range-check` to choose a SOL closing range, compare its historical hit rate with the break-even rate of a paper position, and reveal the archived settlement.
+
+**How CoinGecko API is used.** The server requests 30 days of SOL/USD history ending at market open. It projects consecutive one-hour returns from the opening SOL price and counts closes inside the selected range. Set `COINGECKO_API_KEY` for authenticated history if needed.
+
+**How Solana is used.** Range bounds, opening reference, expiry and the result come directly from PREDICT pm-AMM group and leg accounts on Solana devnet. Positions use hypothetical all-in costs and payouts.
+
+**Built during Long Tail.** The Range Check page, data endpoint, and calculations are the new feature. Bands' market, keeper, and trading interface predate this feature.
+
+- [Historical frequency and break-even comparison](docs/range-check-benchmark.png)
+- [On-chain settlement result](docs/range-check-settlement.png)
+
 ## Run locally
 
 ```bash
