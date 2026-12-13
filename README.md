@@ -74,6 +74,9 @@ Open `/range-check` to choose a SOL closing range, compare its historical hit ra
 
 **Built during Long Tail.** The Range Check page, data endpoint, and calculations are the new feature. Bands' market, keeper, and trading interface predate this feature.
 
+- [Historical frequency and break-even comparison](docs/range-check-benchmark.png)
+- [On-chain settlement result](docs/range-check-settlement.png)
+
 ## Run locally
 
 ```bash
