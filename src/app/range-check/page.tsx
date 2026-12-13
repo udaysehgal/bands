@@ -36,7 +36,7 @@ export default function RangeCheck() {
 
   return <main className="range-check">
     <header>
-      <Link href="/">← Bands</Link>
+      <Link href="/">← Bands</Link> · <Link href="/scorecard">Scorecard: every settled market</Link>
       <h1>Range Check</h1>
       <p>Size a SOL closing-range bet against historical moves, then reveal what a real Solana market did.</p>
     </header>
