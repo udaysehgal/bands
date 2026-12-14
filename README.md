@@ -72,12 +72,15 @@ Open `/range-check` to choose a SOL closing range, compare its historical hit ra
 
 **How Solana is used.** Range bounds, opening reference, expiry and the result come directly from PREDICT pm-AMM group and leg accounts on Solana devnet. Positions use hypothetical all-in costs and payouts.
 
-**Built during Long Tail.** The Range Check page, data endpoint, and calculations are the new feature. Bands' market, keeper, and trading interface predate this feature.
+**Built during Long Tail.** The Range Check page, data endpoint, calculations, and Scorecard are the new feature. The audit also led to a keeper fix for the top range. Bands' original market, keeper, and trading interface predate this feature.
 
 **Scorecard.** `/scorecard` checks every settled Bands market against CoinGecko. It audits each settlement against CoinGecko's SOL/USD price at the close. It scores two forecasts on the real outcomes with Brier scores: the market's opening odds and Range Check's historical frequencies. It also runs a fee-aware paper strategy. `npx tsx scripts/scorecard.ts` rebuilds `public/scorecard.json` from devnet group accounts and CoinGecko's `/coins/solana/market_chart/range`. One call covers the history and one call per market covers the price at its close.
 
+Open the [live Scorecard](https://bands-topaz.vercel.app/scorecard) to inspect the 46 audited settlements. Of those, 32 landed in the range implied by the CoinGecko close. Two settled a range below the keeper's recorded Pyth price and exposed the top-range bug. The Scorecard links to both settlement memos.
+
 - [Historical frequency and break-even comparison](docs/range-check-benchmark.png)
 - [On-chain settlement result](docs/range-check-settlement.png)
+- [Scorecard audit and keeper findings](docs/scorecard-audit.png)
 
 ## Run locally
 
