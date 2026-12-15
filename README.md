@@ -82,7 +82,7 @@ Open the [live Scorecard](https://bands-topaz.vercel.app/scorecard) to inspect t
 - [On-chain settlement result](docs/range-check-settlement.png)
 - [Scorecard audit and keeper findings](docs/scorecard-audit.png)
 
-[Demo video (0:40)](https://youtu.be/OAFyuBXF7_Y)
+[Narrated demo video (1:06)](https://youtu.be/BwMpJTBTIxw)
 
 ## Run locally
 
