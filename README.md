@@ -82,6 +82,8 @@ Open the [live Scorecard](https://bands-topaz.vercel.app/scorecard) to inspect t
 - [On-chain settlement result](docs/range-check-settlement.png)
 - [Scorecard audit and keeper findings](docs/scorecard-audit.png)
 
+[Demo video (0:40)](https://youtu.be/OAFyuBXF7_Y)
+
 ## Run locally
 
 ```bash
@@ -90,7 +92,7 @@ pnpm dev                                  # app on :3000
 npx tsx keeper/keeper.cjs                 # needs keys/authority.json (market authority)
 ```
 
-Optional `.env.local`: `NEXT_PUBLIC_RPC_URL` for the app and `RPC_URL` for the keeper (a private devnet RPC; the public one rate-limits),
+Optional `.env.local` (copy `.env.example`): `NEXT_PUBLIC_RPC_URL` for the app and `RPC_URL` for the keeper (a private devnet RPC; the public one rate-limits),
 `NEXT_PUBLIC_MARGIN_PROGRAM`.
 
 Build the program (devnet needs SBPF v3):
